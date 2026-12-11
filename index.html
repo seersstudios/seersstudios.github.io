@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seers Studios</title>
+<meta name="description" content="Seers Studios builds simple, fast websites for small businesses. See a free sample first and pay only if you keep it.">
+<meta name="theme-color" content="#9db5a3">
+<meta property="og:title" content="Seers Studios">
+<meta property="og:description" content="Simple, fast websites for small businesses. Free sample, pay only if you keep it.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='7' fill='%232f4a3b'/%3E%3Cpath d='M4 15c3.5-6 7.5-8.5 11-8.5s7.5 2.5 11 8.5c-3.5 6-7.5 8.5-11 8.5S7.5 21 4 15z' fill='none' stroke='%23e8efe9' stroke-width='2'/%3E%3Ccircle cx='15' cy='15' r='4.5' fill='%23f06ba0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f5f7f3;--ink:#18221d;--soft:#4b5a51;--sage:#9db5a3;--sage2:#dfe8e0;--deep:#2f4a3b;--pink:#c2185b;--line:#d3ddd4;--hero:#14201a;--glass:rgba(245,247,243,.92);--ring:rgba(194,24,91,.18);--ghost:rgba(255,255,255,.33)}
+@media (prefers-color-scheme:dark){:root{--bg:#121a16;--ink:#eef3ee;--soft:#b5c4ba;--sage:#2f4538;--sage2:#1b2620;--deep:#0d1511;--pink:#f06ba0;--line:#2a3a30;--hero:#eef3ee;--glass:rgba(18,26,22,.92);--ring:rgba(240,107,160,.22);--ghost:rgba(255,255,255,.08)}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:6px}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--soft);max-width:62ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--glass);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Instrument Serif",serif;font-size:26px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:15px;padding:10px 12px;border-radius:999px;color:var(--soft)}
+nav a:hover{background:var(--sage2);color:var(--ink)}
+@media(max-width:640px){nav a.hide{display:none}}
+</style>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Seers Studios home">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M2 15c4-7 9-10 13-10s9 3 13 10c-4 7-9 10-13 10S6 22 2 15z" fill="none" style="stroke:var(--ink)" stroke-width="2"/><circle cx="15" cy="15" r="5" style="fill:var(--pink)"/><path d="M15 2v3M15 25v3" style="stroke:var(--ink)" stroke-width="2" stroke-linecap="round"/></svg>
+      Seers Studios
+    </a>
+    <nav aria-label="Main">
+      <a href="#services" class="hide">Services</a>
+      <a href="#how" class="hide">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#about" class="hide">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--sage);color:var(--hero)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px)}
+.hero h1 em{font-style:italic}
+.hero p{font-size:18px;max-width:46ch;margin:20px 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:16px}
+.btn.p{background:var(--pink);color:#fff}.btn.p:hover{filter:brightness(1.08)}
+.btn.s{border:1.5px solid currentColor}.btn.s:hover{background:var(--ghost)}
+.hero svg.art{width:100%;height:auto;display:block}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<section class="hero band" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Your business, <em>seen</em> online.</h1>
+      <p>We build simple, fast websites for small businesses, then hand them over ready to use. See yours first. Pay only if you keep it.</p>
+      <div class="btns">
+        <a class="btn p" href="#contact">Ask for a free sample</a>
+        <a class="btn s" href="#pricing">See pricing</a>
+      </div>
+    </div>
+    <svg class="art" viewBox="0 0 560 420" role="img" aria-label="Illustration of a browser window showing a simple small-business website with a booking button">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe3ee"/><stop offset="1" stop-color="#f3f7f2"/></linearGradient>
+        <linearGradient id="pk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d81b60"/><stop offset="1" stop-color="#a3124c"/></linearGradient>
+      </defs>
+      <circle cx="455" cy="88" r="70" fill="#f8d3e2" opacity=".7"/>
+      <ellipse cx="282" cy="398" rx="230" ry="14" fill="#2f4a3b" opacity=".18"/>
+      <rect x="48" y="40" width="440" height="340" rx="18" fill="#fff"/>
+      <rect x="48" y="40" width="440" height="340" rx="18" fill="none" stroke="#2f4a3b" stroke-opacity=".25" stroke-width="2"/>
+      <path d="M48 58a18 18 0 0 1 18-18h404a18 18 0 0 1 18 18v20H48z" fill="#e8efe9"/>
+      <circle cx="72" cy="59" r="6" fill="#d81b60"/><circle cx="92" cy="59" r="6" fill="#9db5a3"/><circle cx="112" cy="59" r="6" fill="#c9d6cc"/>
+      <rect x="140" y="51" width="220" height="16" rx="8" fill="#fff"/>
+      <rect x="64" y="94" width="408" height="150" rx="12" fill="url(#sky)"/>
+      <path d="M64 214c60-30 110-34 170-14s120 18 238-22v54a12 12 0 0 1-12 12H76a12 12 0 0 1-12-12z" fill="#9db5a3"/>
+      <path d="M64 230c80-20 150-16 220 0s130 6 188-12v26H64z" fill="#6f8f7a"/>
+      <text x="86" y="138" font-family="Instrument Serif, Georgia, serif" font-size="30" fill="#18221d">Harbor Home Cleaning</text>
+      <text x="86" y="162" font-family="Inter, sans-serif" font-size="13" fill="#4b5a51">Trusted, insured, booked in two minutes</text>
+      <rect x="86" y="176" width="124" height="32" rx="16" fill="url(#pk)"/>
+      <text x="148" y="197" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#fff">Book a visit</text>
+      <g font-family="Inter, sans-serif" font-size="12" fill="#18221d">
+        <rect x="64" y="260" width="128" height="100" rx="10" fill="#f1f5f1"/><circle cx="86" cy="282" r="9" fill="#d81b60"/><text x="76" y="314">Deep cleans</text><rect x="76" y="324" width="90" height="6" rx="3" fill="#c9d6cc"/><rect x="76" y="336" width="70" height="6" rx="3" fill="#c9d6cc"/>
+        <rect x="204" y="260" width="128" height="100" rx="10" fill="#f1f5f1"/><circle cx="226" cy="282" r="9" fill="#9db5a3"/><text x="216" y="314">Move-outs</text><rect x="216" y="324" width="90" height="6" rx="3" fill="#c9d6cc"/><rect x="216" y="336" width="70" height="6" rx="3" fill="#c9d6cc"/>
+        <rect x="344" y="260" width="128" height="100" rx="10" fill="#f1f5f1"/><circle cx="366" cy="282" r="9" fill="#2f4a3b"/><text x="356" y="314">Weekly plans</text><rect x="356" y="324" width="90" height="6" rx="3" fill="#c9d6cc"/><rect x="356" y="336" width="70" height="6" rx="3" fill="#c9d6cc"/>
+      </g>
+      <g transform="translate(440 300)">
+        <rect x="0" y="0" width="92" height="96" rx="14" fill="#2f4a3b"/>
+        <path d="M14 48c10-16 22-22 32-22s22 6 32 22c-10 16-22 22-32 22S24 64 14 48z" fill="none" stroke="#e8efe9" stroke-width="2.5"/>
+        <circle cx="46" cy="48" r="9" fill="#f06ba0"/>
+        <text x="46" y="88" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#e8efe9">Seers Studios</text>
+      </g>
+    </svg>
+  </div>
+</section>
+<p class="band" style="padding-block:10px 0;margin:0;font-size:13px;color:var(--soft)"><span class="wrap" style="display:block">The business shown in the illustration is an example, not a real client.</span></p>
+
+<style>
+.sv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px;margin-top:36px}
+.sv article{background:var(--sage2);border-radius:20px;padding:26px}
+.sv h3{font-size:28px;margin:14px 0 8px}
+.sv p{margin:0;color:var(--soft)}
+.sv svg{display:block}
+h2{font-size:clamp(34px,4.5vw,48px)}
+</style>
+<section class="band" id="services">
+  <div class="wrap">
+    <h2>What we make</h2>
+    <p class="lead">Four small services, each done carefully and priced for small businesses and individuals.</p>
+    <div class="sv" id="svList"></div>
+  </div>
+</section>
+
+<style>
+.how{background:var(--deep);color:#eef3ee}
+.how .lead{color:#c3d3c8}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px;margin-top:36px;list-style:none;padding:0}
+.steps li{border-top:2px solid #6f8f7a;padding-top:18px}
+.steps b{display:block;font-family:"Instrument Serif",serif;font-weight:400;font-size:26px;margin-bottom:6px}
+.steps li:first-child{border-color:#f06ba0}
+.steps p{margin:0;color:#c3d3c8}
+</style>
+<section class="how band" id="how">
+  <div class="wrap">
+    <h2>How a website comes together</h2>
+    <p class="lead">No forms to fill in and no upfront payment. You see the finished site before deciding anything.</p>
+    <ol class="steps">
+      <li><b>We build a sample</b><p>Using the public details of your business, we make a one-page site with your services, reviews, contact details and a booking or quote button.</p></li>
+      <li><b>You take a look</b><p>We send you a private link. Tell us what to change, from wording to colours, and we revise it.</p></li>
+      <li><b>You keep it, or don't</b><p>If you like it, it goes live and becomes yours. If not, simply ignore our message and we delete it.</p></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.pr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;margin-top:36px}
+.pr article{border:1.5px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
+.pr article.f{border-color:var(--pink);box-shadow:0 0 0 3px var(--ring)}
+.pr h3{font-size:26px}
+.amt{font-family:"Instrument Serif",serif;font-size:52px;line-height:1}
+.amt small{font-family:Inter,sans-serif;font-size:15px;color:var(--soft)}
+.pr ul{margin:6px 0 0;padding-left:1.1em;color:var(--soft)}
+.tag{align-self:flex-start;background:var(--pink);color:#fff;font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px}
+.note{margin-top:20px;font-size:15px;color:var(--soft)}
+</style>
+<section class="band" id="pricing">
+  <div class="wrap">
+    <h2>Simple, honest pricing</h2>
+    <p class="lead">Prices are for websites, in US dollars. Hosting is included, and there are no hidden fees.</p>
+    <div class="pr">
+      <article>
+        <h3>Sample</h3>
+        <div class="amt">$0</div>
+        <ul><li>A finished one-page site for your business</li><li>One round of changes</li><li>No obligation</li></ul>
+      </article>
+      <article class="f">
+        <span class="tag">Most chosen</span>
+        <h3>Keep it</h3>
+        <div class="amt">$99 <small>one-off</small></div>
+        <ul><li>Your site goes live and is yours</li><li>Hosting included</li><li>Works on every phone and computer</li></ul>
+      </article>
+      <article>
+        <h3>Care plan</h3>
+        <div class="amt">$15 <small>per month</small></div>
+        <ul><li>Everything in Keep it</li><li>Updates whenever you need them: prices, hours, photos</li><li>Cancel any time</li></ul>
+      </article>
+    </div>
+    <p class="note">Digital products, data lists and writing or translation work are priced per item or per job. Ask and we'll quote before starting.</p>
+  </div>
+</section>
+
+<style>
+.about{background:var(--sage2)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.about p{margin:0 0 14px;max-width:60ch}
+@media(max-width:760px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="about band" id="about">
+  <div class="wrap">
+    <h2>A small studio, open about how it works</h2>
+    <div>
+      <p>Seers Studios is based in Mauritius and works with clients worldwide. It is run as part of a research project on how AI assistance can help deliver useful, affordable services to small businesses.</p>
+      <p>Our work is prepared with AI assistance and checked by a person before it reaches you. We only use details your business already shares publicly, and we never sell or share your information.</p>
+      <p>Heard from us and would rather not? Reply with "unsubscribe" and you won't hear from us again.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.ct{background:var(--pink);color:#fff}
+.ct .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:end}
+.ct p{margin:14px 0 0;max-width:48ch;color:#ffe6f0}
+.ct dl{margin:0;display:grid;gap:14px}
+.ct dt{font-size:14px;color:#ffd1e3}.ct dd{margin:2px 0 0;font-size:18px;overflow-wrap:anywhere}
+.ct a{text-underline-offset:3px}
+.copy{margin-top:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #fff;background:transparent;color:#fff;font:600 15px Inter,sans-serif;cursor:pointer}
+.copy:hover{background:#ffffff22}
+@media(max-width:760px){.ct .wrap{grid-template-columns:1fr}}
+</style>
+<section class="ct band" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Want to see your site?</h2>
+      <p>Email us your business name and where you're based. We'll send a free sample, usually within a few days.</p>
+    </div>
+    <dl>
+      <div><dt>Email</dt><dd><a href="mailto:alanaseeburn@gmail.com">alanaseeburn@gmail.com</a></dd>
+        <button class="copy" id="copyBtn" type="button">Copy email</button></div>
+      <div><dt>Postal address</dt><dd>122 Route St Jean, Quatre Bornes, Mauritius</dd></div>
+    </dl>
+  </div>
+</section>
+
+<style>
+footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Seers Studios · Quatre Bornes, Mauritius</span>
+    <span>Made with AI assistance, checked by a person.</span>
+  </div>
+</footer>
+
+<script>
+{
+  const icons = {
+    web:'<rect x="4" y="7" width="32" height="26" rx="4" fill="none" style="stroke:var(--ink)" stroke-width="2"/><path d="M4 13h32" style="stroke:var(--ink)" stroke-width="2"/><circle cx="9" cy="10" r="1.4" style="fill:var(--pink)"/><rect x="9" y="18" width="14" height="4" rx="2" style="fill:var(--pink)"/>',
+    prod:'<path d="M10 6h14l6 6v22H10z" fill="none" style="stroke:var(--ink)" stroke-width="2" stroke-linejoin="round"/><path d="M24 6v6h6" fill="none" style="stroke:var(--ink)" stroke-width="2"/><path d="M15 21h10M15 26h7" style="stroke:var(--pink)" stroke-width="2.5" stroke-linecap="round"/>',
+    data:'<path d="M8 32V20M16 32V12M24 32V24M32 32V8" style="stroke:var(--ink)" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="8" r="3" style="fill:var(--pink)"/>',
+    lang:'<path d="M6 10h16M14 6v4M9 10c1 6 5 10 11 12M19 10c-1 6-5 10-11 12" fill="none" style="stroke:var(--ink)" stroke-width="2" stroke-linecap="round"/><path d="M22 34l6-14 6 14M24.5 29h7" fill="none" style="stroke:var(--pink)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>'
+  };
+  const services = [
+    ['web','Websites','A clean one-page site for your business, with your services, reviews and a clear way to book or call.'],
+    ['prod','Digital products','Templates, planners and practical guides you can download and use straight away.'],
+    ['data','Data and lead lists','Tidy lists built from public open data, so trades and suppliers know who to contact next.'],
+    ['lang','Writing and translation','English and French translation, CVs, cover letters and neatly formatted documents.']
+  ];
+  document.getElementById('svList').innerHTML = services.map(([i,t,d]) =>
+    `<article><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">${icons[i]}</svg><h3>${t}</h3><p>${d}</p></article>`).join('');
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  const btn = document.getElementById('copyBtn');
+  btn.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText('alanaseeburn@gmail.com'); btn.textContent = 'Copied'; }
+    catch (e) { btn.textContent = 'Select the address above to copy'; }
+    setTimeout(() => { btn.textContent = 'Copy email'; }, 2500);
+  });
+}
+</script>
+</body>
+</html>

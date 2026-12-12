@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Rapunzel sample redesign</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#fbf6ef;--ink:#2b2320;--soft:#6b5c55;--rose:#b4455f;--blush:#f3dfe0;--gold:#c99a4b;--deep:#3b2a2f;--line:#eadbd6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--ivory);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+a{color:inherit}a:focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(40px,7vw,88px) max(5vw,18px)}.wrap{max-width:1100px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px}
+.btn.p{background:var(--rose);color:#fff}.btn.s{border:1.5px solid var(--ink)}
+h2{font-size:clamp(34px,5vw,50px)}.lead{color:var(--soft);max-width:60ch}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.sample{background:var(--gold);color:#1e1712;font-size:14px;padding:10px max(5vw,18px);text-align:center}.sample a{font-weight:600}
+header{position:sticky;top:0;z-index:5;background:rgba(251,246,239,.95);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(5vw,18px);flex-wrap:wrap}
+.logo{font-family:Fraunces,serif;font-style:italic;font-size:26px;text-decoration:none;color:var(--rose)}
+nav{display:flex;gap:2px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--soft);font-size:15px;padding:10px 12px;border-radius:999px}
+nav a:hover{background:var(--blush);color:var(--ink)}
+@media(max-width:620px){nav a.h{display:none}}
+</style>
+<div class="sample" role="note">Sample redesign made by <a href="https://seersstudios.github.io">Seers Studios</a> to show an idea. This is not the official Rapunzel website: visit <a href="https://www.rapunzelinc.com/">rapunzelinc.com</a>.</div>
+<header><div class="wrap">
+  <a class="logo" href="#top">Rapunzel</a>
+  <nav aria-label="Main"><a href="#services" class="h">Services</a><a href="#visit" class="h">Hours</a><a href="#book">Book</a></nav>
+</div></header>
+
+<style>
+.hero{background:linear-gradient(180deg,var(--blush),var(--ivory))}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,60px);align-items:center}
+.hero h1{font-size:clamp(46px,8vw,78px)}.hero h1 em{color:var(--rose);font-style:italic}
+.hero p{font-size:18px;color:var(--soft);max-width:44ch;margin:18px 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.pill{display:inline-block;font-size:14px;color:var(--rose);border:1px solid #e3c4c8;border-radius:999px;padding:4px 12px;margin-bottom:18px;background:#fff8}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero svg{max-width:320px;margin:0 auto}}
+</style>
+<section class="hero band" id="top"><div class="wrap">
+  <div>
+    <span class="pill">Full service hair salon · Burlington, Vermont · since 1997</span>
+    <h1>Let your <em>hair</em> down.</h1>
+    <p>A team-oriented salon on Center Street, owned and run by two professional hairdressers. Haircuts, color, styling, skin care, waxing and nails.</p>
+    <div class="btns"><a class="btn p" href="#book">Book an appointment</a><a class="btn s" href="#services">Our services</a></div>
+  </div>
+  <svg viewBox="0 0 360 400" role="img" aria-label="Illustration of a stone tower with a long braid of hair flowing from its window">
+    <ellipse cx="180" cy="380" rx="130" ry="10" fill="#3b2a2f" opacity=".12"/>
+    <path d="M120 380V150h100v230z" fill="#e8d7cc"/><path d="M170 150h50v230h-50z" fill="#d8c3b5"/>
+    <path d="M108 150l62-70 62 70z" fill="#b4455f"/><path d="M170 80l62 70h-62z" fill="#963750"/>
+    <rect x="148" y="180" width="34" height="44" rx="17" fill="#3b2a2f"/>
+    <g stroke="#cdb8aa" stroke-width="2"><path d="M120 250h100M120 300h100M120 340h100"/><path d="M150 250v50M190 300v40M160 340v40"/></g>
+    <path d="M178 212c40 30-30 60 10 95s-25 55 15 80" fill="none" stroke="#c99a4b" stroke-width="16" stroke-linecap="round"/>
+    <path d="M178 212c40 30-30 60 10 95s-25 55 15 80" fill="none" stroke="#e2bf7c" stroke-width="5" stroke-dasharray="10 12" stroke-linecap="round"/>
+    <circle cx="203" cy="386" r="9" fill="#b4455f"/>
+    <g fill="#c99a4b"><circle cx="70" cy="110" r="3"/><circle cx="290" cy="90" r="2.5"/><circle cx="300" cy="200" r="2"/><circle cx="60" cy="230" r="2"/></g>
+  </svg>
+</div></section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:30px;list-style:none;padding:0}
+.svc li{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;font-weight:500}
+.svc li span{display:block;font-weight:400;color:var(--soft);font-size:15px;margin-top:2px}
+.note{margin-top:22px;background:var(--blush);border-radius:14px;padding:14px 18px}
+</style>
+<section class="band" id="services"><div class="wrap">
+  <h2>Services</h2>
+  <p class="lead">Everything for hair, skin and nails under one roof. Not sure what you need? Ask about a complimentary consultation.</p>
+  <ul class="svc">
+    <li>Haircuts</li>
+    <li>Styling</li>
+    <li>Color services &amp; highlights</li>
+    <li>Re-texturizing</li>
+    <li>Hair treatment</li>
+    <li>Waxing</li>
+    <li>Skin care</li>
+    <li>Manicure &amp; pedicure</li>
+  </ul>
+  <p class="note"><b>Complimentary consultation.</b> Ask about it when you book.</p>
+</div></section>
+
+<style>
+.visit{background:var(--deep);color:#f7ece6}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,60px)}
+.hours{list-style:none;padding:0;margin:20px 0 0}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid #5a4249}
+.hours .c{color:#c9b3ad}
+dl{margin:20px 0 0;display:grid;gap:16px}dt{font-size:14px;color:var(--gold)}dd{margin:2px 0 0;font-size:17px;overflow-wrap:anywhere}
+.visit p{color:#d9c8c2;font-size:15px}
+@media(max-width:760px){.visit .wrap{grid-template-columns:1fr}}
+</style>
+<section class="visit band" id="visit"><div class="wrap">
+  <div>
+    <h2>Hours</h2>
+    <ul class="hours">
+      <li><span>Tuesday</span></li>
+      <li><span>Wednesday</span></li>
+      <li><span>Thursday</span></li>
+      <li><span>Friday</span></li>
+      <li><span>Saturday</span></li>
+      <li><span>Sunday &amp; Monday</span><span class="c">Closed</span></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Find us</h2>
+    <dl>
+      <div><dt>Address</dt><dd>13 Center Street<br>Burlington, Vermont 05401</dd></div>
+      <div><dt>Parking</dt><dd>Bank Street garage (Park Mobile zone #5819) or on Center Street (zone #5803), paid with the Park Mobile app.</dd></div>
+      <div><dt>Follow</dt><dd><a href="https://www.instagram.com/rapunzelinc">Instagram</a> · <a href="https://www.facebook.com/Rapunzelinc">Facebook</a></dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<style>
+.book{background:var(--rose);color:#fff;text-align:center}
+.book p{max-width:46ch;margin:12px auto 24px;color:#fde9ee}
+.book .btns{justify-content:center}.book .btn{background:#fff;color:var(--rose)}.book .btn.s{background:transparent;color:#fff;border-color:#fff}
+.book small{display:block;margin-top:18px;color:#fde9ee;font-size:15px}
+footer{padding:26px max(5vw,18px);font-size:14px;color:var(--soft);text-align:center}
+</style>
+<section class="book band" id="book"><div class="wrap">
+  <h2>Book your appointment</h2>
+  <p>Call the salon or send us an email with the service you'd like and a few times that suit you.</p>
+  <div class="btns"><a class="btn" href="tel:+18026587883">Call (802) 658-7883</a><a class="btn s" href="mailto:rapunzelinc@comcast.net?subject=Appointment%20Inquiry">Email us</a></div>
+  <small>rapunzelinc@comcast.net</small>
+</div></section>
+<footer>Sample redesign by Seers Studios · Business details taken from Rapunzel's own public website</footer>
+</body>
+</html>

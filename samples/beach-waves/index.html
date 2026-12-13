@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Beach Waves Salon sample redesign</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--sand:#faf6f0;--ink:#24302f;--soft:#56625f;--sea:#2f6f6a;--seadk:#235450;--foam:#e3efec;--shell:#efe2d3;--line:#e5dccf}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--sand);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+a{color:inherit}a:focus-visible{outline:3px solid var(--sea);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(40px,7vw,88px) max(5vw,18px)}.wrap{max-width:1100px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px;text-align:center}
+.btn.p{background:var(--sea);color:#fff}.btn.s{border:1.5px solid var(--ink)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+h2{font-size:clamp(36px,5.5vw,54px)}.lead{color:var(--soft);max-width:60ch}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.sample{background:var(--shell);color:#2a2118;font-size:14px;padding:10px max(5vw,18px);text-align:center}.sample a{font-weight:600}
+header{position:sticky;top:0;z-index:5;background:rgba(250,246,240,.96);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(5vw,18px);flex-wrap:wrap}
+.logo{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:27px;text-decoration:none;color:var(--seadk)}
+nav{display:flex;gap:2px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--soft);font-size:15px;padding:10px 12px;border-radius:999px}
+nav a:hover{background:var(--foam);color:var(--ink)}
+@media(max-width:620px){nav a.h{display:none}}
+
+.hero{background:linear-gradient(180deg,var(--foam),var(--sand))}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,60px);align-items:center}
+.hero h1{font-size:clamp(48px,8.5vw,84px)}.hero h1 em{color:var(--sea)}
+.hero p{font-size:18px;color:var(--soft);max-width:44ch;margin:18px 0 28px}
+.pill{display:inline-block;font-size:14px;color:var(--seadk);border:1px solid #bcd6d1;border-radius:999px;padding:4px 12px;margin-bottom:18px;background:#fff9}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero svg{max-width:300px;margin:0 auto}}
+
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:30px;list-style:none;padding:0}
+.team li{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:6px}
+.team h3{font-size:28px}.team .r{font-size:14px;color:var(--sea);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.team p{margin:0;color:var(--soft)}.team .btn{margin-top:10px;min-height:46px;font-size:15px}
+
+.visit{background:var(--seadk);color:#eef5f3}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,60px)}
+dl{margin:20px 0 0;display:grid;gap:16px}dt{font-size:14px;color:#a9d3cc}dd{margin:2px 0 0;font-size:17px;overflow-wrap:anywhere}
+.visit a{color:#fff}
+@media(max-width:760px){.visit .wrap{grid-template-columns:1fr}}
+
+.book{background:var(--foam);text-align:center}
+.book p{max-width:48ch;margin:12px auto 24px;color:var(--soft)}
+.book .btns{justify-content:center}
+footer{padding:26px max(5vw,18px);font-size:14px;color:var(--soft);text-align:center}
+</style>
+</head>
+<body>
+<div class="sample" role="note">Sample redesign made by <a href="https://seersstudios.github.io">Seers Studios</a> to show an idea. This is not the official Beach Waves Salon website: visit <a href="https://www.mtbeachwaves.com/">mtbeachwaves.com</a>.</div>
+<header><div class="wrap">
+  <a class="logo" href="#top">Beach Waves</a>
+  <nav aria-label="Main"><a href="#team" class="h">Our team</a><a href="#visit" class="h">Visit</a><a href="#book">Book</a></nav>
+</div></header>
+
+<main>
+<section class="hero band" id="top"><div class="wrap">
+  <div>
+    <span class="pill">Salon &amp; Lash Bar · Billings, Montana</span>
+    <h1>Hello <em>beautiful</em>, we're so glad you're here.</h1>
+    <p>Billings' most beautiful, quaint and modern salon. Step away from your everyday life and relax in a friendly oasis where the focus is you.</p>
+    <div class="btns"><a class="btn p" href="#team">Book with a stylist</a><a class="btn s" href="tel:+14063719283">Call 406.371.9283</a></div>
+  </div>
+  <svg viewBox="0 0 360 320" role="img" aria-label="Illustration of soft ocean waves under a rising sun">
+    <circle cx="250" cy="110" r="58" fill="#efe2d3"/>
+    <circle cx="250" cy="110" r="40" fill="#f3d9bd"/>
+    <path d="M0 190c40-26 80-26 120 0s80 26 120 0 80-26 120 0v130H0z" fill="#bcd6d1"/>
+    <path d="M0 225c40-26 80-26 120 0s80 26 120 0 80-26 120 0v95H0z" fill="#7fb0a8"/>
+    <path d="M0 262c40-26 80-26 120 0s80 26 120 0 80-26 120 0v58H0z" fill="#2f6f6a"/>
+    <path d="M0 190c40-26 80-26 120 0s80 26 120 0 80-26 120 0" fill="none" stroke="#fff" stroke-width="3" opacity=".7"/>
+  </svg>
+</div></section>
+
+<section class="band" id="team"><div class="wrap">
+  <h2>Our team</h2>
+  <p class="lead">Each stylist specializes in something different, and each one keeps her own booking calendar. Pick who you'd like to see and book straight into her schedule.</p>
+  <ul class="team">
+    <li><span class="r">Owner + Cosmetologist</span><h3>Brittany Bauer</h3><p>Hair extensions + eyelash extensions</p><a class="btn p" href="https://beachwavessalon.glossgenius.com/services">Book with Brittany</a></li>
+    <li><span class="r">Cosmetologist</span><h3>Liz Maya</h3><p>Haircolor + tape-in hair extensions</p><a class="btn p" href="https://beachwavessalon.glossgenius.com">Book with Liz</a></li>
+    <li><span class="r">Cosmetologist</span><h3>Delmarie Bell</h3><p>Balayage + lash extensions</p><a class="btn p" href="https://delmariebell.glossgenius.com/">Book with Delmarie</a></li>
+    <li><span class="r">Cosmetologist</span><h3>Ansleigh Baker</h3><p>Blonding + lived-in color</p><a class="btn p" href="https://beachwavessalon.glossgenius.com">Book with Ansleigh</a></li>
+  </ul>
+</div></section>
+
+<section class="visit band" id="visit"><div class="wrap">
+  <div>
+    <h2>Hours</h2>
+    <dl>
+      <div><dt>Monday to Saturday</dt><dd>By appointment only</dd></div>
+      <div><dt>Same day</dt><dd>Same day appointments may be available upon request.</dd></div>
+    </dl>
+  </div>
+  <div>
+    <h2>Find us</h2>
+    <dl>
+      <div><dt>Address</dt><dd>111 S 24th St. W, Suite 9<br>Billings, MT 59102<br>Inside the Rimrock Mini Mall</dd></div>
+      <div><dt>Contact</dt><dd><a href="tel:+14063719283">406.371.9283</a><br><a href="mailto:mtbeachwaves@gmail.com">mtbeachwaves@gmail.com</a></dd></div>
+      <div><dt>Follow</dt><dd><a href="https://www.instagram.com/beachwavessalonllc">Instagram</a> · <a href="https://www.facebook.com/beachwavessalonllc">Facebook</a> · <a href="https://www.yelp.com/biz/beach-waves-salon-and-lash-bar-billings">Yelp</a></dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section class="book band" id="book"><div class="wrap">
+  <h2>Ready for your appointment?</h2>
+  <p>Book online with your stylist, or give the salon a call. Have a question? We're happy to help.</p>
+  <div class="btns"><a class="btn p" href="https://beachwavessalon.glossgenius.com">Book online</a><a class="btn s" href="tel:+14063719283">Call 406.371.9283</a></div>
+</div></section>
+</main>
+<footer>Sample redesign by Seers Studios · Business details taken from Beach Waves Salon's own public website · Booking links go to the salon's existing GlossGenius pages</footer>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Posh Hair Studio &amp; Spa sample redesign</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f8f4ef;--ink:#241c26;--soft:#5e5360;--plum:#5b3a63;--plumdk:#3e2744;--lilac:#ece2ee;--gold:#b48a3c;--line:#e4d9e2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--cream);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+a{color:inherit}a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(40px,7vw,88px) max(5vw,18px)}.wrap{max-width:1100px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px;text-align:center}
+.btn.p{background:var(--plum);color:#fff}.btn.s{border:1.5px solid var(--ink)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+h2{font-size:clamp(32px,5vw,48px)}.lead{color:var(--soft);max-width:62ch}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.sample{background:#f1e6c9;color:#2a2112;font-size:14px;padding:10px max(5vw,18px);text-align:center}.sample a{font-weight:600}
+header{position:sticky;top:0;z-index:5;background:rgba(248,244,239,.96);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(5vw,18px);flex-wrap:wrap}
+.logo{font-family:"Playfair Display",serif;font-size:26px;text-decoration:none;color:var(--plum)}.logo span{color:var(--gold);font-style:italic;font-weight:500}
+nav{display:flex;gap:2px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--soft);font-size:15px;padding:10px 12px;border-radius:999px}
+nav a:hover{background:var(--lilac);color:var(--ink)}
+@media(max-width:620px){nav a.h{display:none}}
+
+.hero{background:linear-gradient(160deg,var(--plumdk),var(--plum));color:#fff}
+.hero h1{font-size:clamp(44px,8vw,80px);max-width:14ch}.hero h1 em{color:#e8c77f;font-weight:500}
+.hero p{font-size:18px;color:#eadcec;max-width:50ch;margin:18px 0 28px}
+.pill{display:inline-block;font-size:14px;color:#f3e3bb;border:1px solid #8e6b93;border-radius:999px;padding:4px 12px;margin-bottom:18px}
+.hero .btn.p{background:#e8c77f;color:var(--plumdk)}.hero .btn.s{border-color:#fff;color:#fff}
+
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;margin-top:28px;list-style:none;padding:0}
+.svc li{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;font-weight:600}
+.svc li span{display:block;font-weight:400;color:var(--soft);font-size:15px;margin-top:2px}
+
+.pros{background:var(--lilac)}
+.plist{columns:2 220px;column-gap:28px;list-style:none;padding:0;margin:26px 0 0}
+.plist li{break-inside:avoid;padding:9px 0;border-bottom:1px solid #d7c8d8}
+.plist b{display:block}.plist span{color:var(--soft);font-size:15px}
+.note{margin-top:22px;background:#fff;border-radius:14px;padding:14px 18px}
+
+.visit{background:var(--plumdk);color:#f4ecf5}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,60px)}
+.hours{list-style:none;padding:0;margin:20px 0 0}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid #6a4a70}
+dl{margin:20px 0 0;display:grid;gap:16px}dt{font-size:14px;color:#e8c77f}dd{margin:2px 0 0;font-size:17px;overflow-wrap:anywhere}
+.visit p{color:#d9c7db;font-size:15px}.visit a{color:#fff}
+@media(max-width:760px){.visit .wrap{grid-template-columns:1fr}}
+
+.book{background:var(--cream);text-align:center}
+.book p{max-width:50ch;margin:12px auto 24px;color:var(--soft)}
+.book .btns{justify-content:center}
+footer{padding:26px max(5vw,18px);font-size:14px;color:var(--soft);text-align:center}
+</style>
+</head>
+<body>
+<div class="sample" role="note">Sample redesign made by <a href="https://seersstudios.github.io">Seers Studios</a> to show an idea. This is not the official Posh Hair Studio &amp; Spa website: visit <a href="https://www.poshfargo.com/">poshfargo.com</a>.</div>
+<header><div class="wrap">
+  <a class="logo" href="#top">Posh <span>Hair Studio &amp; Spa</span></a>
+  <nav aria-label="Main"><a href="#services" class="h">Services</a><a href="#providers" class="h">Providers</a><a href="#book">Book</a></nav>
+</div></header>
+
+<main>
+<section class="hero band" id="top"><div class="wrap">
+  <span class="pill">Fargo, North Dakota · Independent beauty &amp; wellness professionals</span>
+  <h1>Your premier <em>salon and spa</em> experience in Fargo.</h1>
+  <p>Private, beautifully designed studio spaces where independent hair, skin, nail and massage professionals each build their own identity, together in one community of excellence.</p>
+  <div class="btns"><a class="btn p" href="https://www.vagaro.com/poshhairstudioandspa/staff">Book online now</a><a class="btn s" href="tel:+17013884936">Call 701-388-4936</a></div>
+</div></section>
+
+<section class="band" id="services"><div class="wrap">
+  <h2>Services</h2>
+  <p class="lead">Everything under one roof. Each provider's own page lists the services they offer and their pricing.</p>
+  <ul class="svc">
+    <li>Hair<span>Men's &amp; women's haircuts, chemical services, hair extensions</span></li>
+    <li>Skin care<span>Facials, body wraps</span></li>
+    <li>Nail care<span>Manicures, pedicures, acrylic &amp; gel builders</span></li>
+    <li>Waxing<span>Facial waxing &amp; tinting, body waxing</span></li>
+    <li>Eyelash extensions</li>
+    <li>Massage<span>Deep tissue, cupping, pregnancy, reiki, hot stones, bamboo</span></li>
+    <li>Updos &amp; make up</li>
+    <li>Spray tanning<span>Norvell airbrush tan</span></li>
+    <li>Men's grooming</li>
+    <li>Permanent make-up</li>
+  </ul>
+</div></section>
+
+<section class="pros band" id="providers"><div class="wrap">
+  <h2>Our providers</h2>
+  <p class="lead">Each provider is independent and keeps their own hours, so it's best to book a time. For rescheduling or questions about a service, contact your provider directly.</p>
+  <ul class="plist">
+    <li><b>Andrea Marts</b><span>Skin specialist &amp; nail tech</span></li>
+    <li><b>Amanda Solway (Wagner)</b><span>Hair stylist &amp; men's grooming</span></li>
+    <li><b>Samantha O'Hara</b><span>Hair stylist</span></li>
+    <li><b>Karissa Geiger</b><span>Nail tech</span></li>
+    <li><b>Dayna Althouse</b><span>Hair stylist</span></li>
+    <li><b>Jordyn Mae</b><span>Hair stylist &amp; make up artist</span></li>
+    <li><b>Bailey H</b><span>Hair stylist &amp; lash artist</span></li>
+    <li><b>Lindsey Willey</b><span>Massage therapist</span></li>
+    <li><b>Gena Taillon</b><span>Nail tech</span></li>
+    <li><b>Holly B</b><span>Nail tech</span></li>
+    <li><b>Sarah Uhler</b><span>Massage therapist</span></li>
+    <li><b>Emily Hatzenbeller</b><span>Massage therapist</span></li>
+    <li><b>Ashley Carlton</b><span>Hair stylist</span></li>
+    <li><b>Kelli Karn</b><span>Hair stylist</span></li>
+    <li><b>Lynn M</b><span>Hair stylist &amp; make-up artist</span></li>
+    <li><b>Svetlana Seay</b><span>Hair stylist</span></li>
+    <li><b>Aleana Peltier</b><span>Permanent make-up artist</span></li>
+    <li><b>Jamie</b><span>Nail tech</span></li>
+    <li><b>Edward</b><span>Hair stylist</span></li>
+  </ul>
+  <p class="note">Beauty professional looking for your own space? See <a href="https://www.poshfargo.com/studio-rentals">studio rentals</a>.</p>
+</div></section>
+
+<section class="visit band" id="visit"><div class="wrap">
+  <div>
+    <h2>Hours</h2>
+    <ul class="hours">
+      <li><span>Monday to Saturday</span><span>8 AM – 10 PM</span></li>
+      <li><span>Sunday</span><span>10 AM – 6 PM</span></li>
+    </ul>
+    <p>Each provider works different hours, so please book a time.</p>
+  </div>
+  <div>
+    <h2>Find us</h2>
+    <dl>
+      <div><dt>DeMores Office Buildings</dt><dd>1320–1322 23rd St S<br>1318 23rd St S<br>1308–1310 23rd St S<br>Fargo, ND 58103</dd></div>
+      <div><dt>Which building?</dt><dd><a href="https://www.poshfargo.com/provider-buildings-locations">Provider buildings &amp; locations</a></dd></div>
+      <div><dt>Contact</dt><dd><a href="tel:+17013884936">701-388-4936</a><br><a href="mailto:poshfargo@gmail.com">poshfargo@gmail.com</a></dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section class="book band" id="book"><div class="wrap">
+  <h2>Book your visit</h2>
+  <p>Choose your provider and a time online, or treat someone to an eGift card.</p>
+  <div class="btns"><a class="btn p" href="https://www.vagaro.com/poshhairstudioandspa/staff">Book online now</a><a class="btn s" href="https://www.poshfargo.com/egift-cards">eGift cards</a><a class="btn s" href="https://www.poshfargo.com/reviews">Reviews</a></div>
+</div></section>
+</main>
+<footer>Sample redesign by Seers Studios · Business details taken from Posh Hair Studio &amp; Spa's own public website · Booking and gift card links go to the existing Vagaro and Posh pages</footer>
+</body>
+</html>

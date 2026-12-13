@@ -14,7 +14,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:64px}
 body{margin:0;background:var(--cream);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
 h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.08;margin:0}
-a{color:inherit}a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+a{color:inherit}a:focus-visible{outline:3px solid var(--plum);outline-offset:3px;border-radius:6px}
 .band{padding:clamp(40px,7vw,88px) max(5vw,18px)}.wrap{max-width:1100px;margin:0 auto}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px;text-align:center}
 .btn.p{background:var(--plum);color:#fff}.btn.s{border:1.5px solid var(--ink)}
@@ -25,10 +25,12 @@ h2{font-size:clamp(32px,5vw,48px)}.lead{color:var(--soft);max-width:62ch}
 .sample{background:#f1e6c9;color:#2a2112;font-size:14px;padding:10px max(5vw,18px);text-align:center}.sample a{font-weight:600}
 header{position:sticky;top:0;z-index:5;background:rgba(248,244,239,.96);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(5vw,18px);flex-wrap:wrap}
-.logo{font-family:"Playfair Display",serif;font-size:26px;text-decoration:none;color:var(--plum)}.logo span{color:var(--gold);font-style:italic;font-weight:500}
+.logo{font-family:"Playfair Display",serif;font-size:26px;text-decoration:none;color:var(--plum)}.logo span{color:#9a7330;font-style:italic;font-weight:500}
 nav{display:flex;gap:2px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--soft);font-size:15px;padding:10px 12px;border-radius:999px}
 nav a:hover{background:var(--lilac);color:var(--ink)}
-@media(max-width:620px){nav a.h{display:none}}
+@media(max-width:620px){nav a.h{display:none}header .wrap{flex-wrap:nowrap}}
+@media(max-width:400px){.logo{font-size:20px}}
+.hero a:focus-visible,.visit a:focus-visible{outline-color:#e8c77f}
 
 .hero{background:linear-gradient(160deg,var(--plumdk),var(--plum));color:#fff}
 .hero h1{font-size:clamp(44px,8vw,80px);max-width:14ch}.hero h1 em{color:#e8c77f;font-weight:500}
@@ -77,7 +79,7 @@ footer{padding:26px max(5vw,18px);font-size:14px;color:var(--soft);text-align:ce
 
 <section class="band" id="services"><div class="wrap">
   <h2>Services</h2>
-  <p class="lead">Everything under one roof. Each provider's own page lists the services they offer and their pricing.</p>
+  <p class="lead">Everything under one roof.</p>
   <ul class="svc">
     <li>Hair<span>Men's &amp; women's haircuts, chemical services, hair extensions</span></li>
     <li>Skin care<span>Facials, body wraps</span></li>
@@ -112,7 +114,7 @@ footer{padding:26px max(5vw,18px);font-size:14px;color:var(--soft);text-align:ce
     <li><b>Kelli Karn</b><span>Hair stylist</span></li>
     <li><b>Lynn M</b><span>Hair stylist &amp; make-up artist</span></li>
     <li><b>Svetlana Seay</b><span>Hair stylist</span></li>
-    <li><b>Aleana Peltier</b><span>Permanent make-up artist</span></li>
+    <li><b>Aleana Peltier</b><span>Permanent make-up</span></li>
     <li><b>Jamie</b><span>Nail tech</span></li>
     <li><b>Edward</b><span>Hair stylist</span></li>
   </ul>

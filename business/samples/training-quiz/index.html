@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample AI policy quiz</title>
+<meta name="claude:search" content="A ten-question multiple-choice quiz on a company's AI acceptable-use policy, made as a sample staff training for a fictional freight company. Staff pick an answer, see instant feedback, and get a score with a pass mark of 8 out of 10. Pastel sage and fuchsia design that works on phones.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#F4F7F1;--ink:#1F2A22;--soft:#46523F;--sage:#C9D9BD;--sageDk:#3F5636;--fu:#B0246A;--fuL:#F7D3E4;--card:#FBFBF8;--ok:#CAECC8;--no:#F9BEBE}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "DM Sans",Arial,sans-serif;overflow-x:clip}
+h1,h2{line-height:1.1;margin:0 0 .4em}
+button{font:inherit}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--fu);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:#1E2A21;color:#E8EFE3;padding:28px max(5vw,16px)}
+header .w{max-width:760px;margin:0 auto}
+header p{margin:0;color:#C9D9BD}
+header h1{font-size:clamp(30px,5vw,42px)}
+.bar{height:10px;background:#2C3B2F;border-radius:99px;margin-top:18px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--fu);transition:width .3s}
+main{padding:28px max(5vw,16px) 48px}
+.w{max-width:760px;margin:0 auto}
+.q{background:var(--card);border-radius:20px;padding:24px}
+.q h2{font-size:clamp(22px,3.4vw,28px)}
+.count{color:var(--fu);font-weight:600;margin:0 0 6px}
+.opts{display:grid;gap:12px;margin:18px 0}
+.opt{text-align:left;min-height:52px;padding:14px 16px;border-radius:14px;border:2px solid #5E7A55;background:#fff;color:var(--ink);cursor:pointer}
+.opt:hover{border-color:var(--sageDk)}
+.opt.ok{background:var(--ok);border-color:#3F7A3A}
+.opt.no{background:var(--no);border-color:#A33}
+.opt:disabled{cursor:default}
+.fb{border-radius:14px;padding:14px 16px;margin:0 0 16px}
+.fb.ok{background:var(--ok)}
+.fb.no{background:var(--fuL)}
+.btn{min-height:48px;padding:0 24px;border-radius:999px;border:0;background:var(--fu);color:#fff;font-weight:600;cursor:pointer}
+.btn.alt{background:transparent;color:var(--fu);border:2px solid var(--fu)}
+.res{background:var(--card);border-radius:20px;padding:28px;text-align:center}
+.score{font-size:64px;font-weight:700;color:var(--fu);line-height:1}
+.res label{display:block;margin:18px 0 6px;font-weight:600}
+.res input{font:inherit;font-size:16px;min-height:48px;width:100%;max-width:360px;padding:0 14px;border-radius:12px;border:2px solid #5E7A55}
+.cert{margin-top:18px;border:2px dashed var(--sageDk);border-radius:16px;padding:18px;display:none}
+.row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.note{font-size:16px;color:var(--soft);margin-top:24px;text-align:center}
+</style>
+<header>
+ <div class="w">
+  <p>Tamarind Freight Co · AI staff training</p>
+  <h1>AI policy quiz</h1>
+  <p id="sub">10 questions. Pass mark: 8 out of 10.</p>
+  <div class="bar" aria-hidden="true"><i id="prog"></i></div>
+ </div>
+</header>
+<main>
+ <div class="w" id="app"></div>
+ <p id="sr" class="vh" aria-live="polite"></p>
+ <p class="note">Sample made by Seers Studios for a fictional company. Nothing you type here is saved or sent anywhere. <a href="../../">Back to Seers Studios</a></p>
+</main>
+<script>
+{
+const Q=[
+ {q:"A customer emails you their passport copy. Can you paste it into ChatGPT to pull out the details?",o:["Yes, because the company ChatGPT account is approved","Yes, if you delete the chat afterwards","No: ID copies are Red data and never go into any AI tool"],a:2,e:"The colour of the data comes first. ID copies are Red, and Red data never goes into any AI tool, even an approved company one."},
+ {q:"Which of these is Green data?",o:["Our published shipping rates","A customer's phone number","A client's rate sheet"],a:0,e:"Green means public or harmless. Published rates are already public. Phone numbers and a client's rate sheet are Red."},
+ {q:"Your friend recommends a free AI app that writes great emails. What do you do?",o:["Try it on one email and see","Email Priya and wait until it's on the approved tools list","Use it only for Amber data"],a:1,e:"Only tools on the approved list can be used. Ask Priya first and wait for it to be added."},
+ {q:"ChatGPT drafts a quote with a delivery date. What must happen before it goes to the client?",o:["Nothing, the AI checked it","A person checks the date, figures and names against the source","Run it through a second AI tool"],a:1,e:"A person checks every output. You're responsible for what you send, whoever drafted it."},
+ {q:"You want the company Claude account to summarise this month's shipment totals, with every client name removed, for an internal report. Is that OK?",o:["No, internal figures can't go into any AI tool","Yes: totals with no client names are Amber, and company Claude is approved for Amber","Only if you use your personal Claude account"],a:1,e:"Internal figures with client names removed are Amber. Company Claude, ChatGPT and Copilot are approved for Amber. Personal accounts are never approved."},
+ {q:"Which use of AI is NOT allowed?",o:["Summarising a long supplier contract you're allowed to share","Deciding which job applicant to reject","Rewriting an email so it reads more clearly"],a:1,e:"AI must never make final decisions about hiring, pay, discipline or credit."},
+ {q:"A client asks if we use AI. What's the right answer?",o:["Say no, to avoid worrying them","Change the subject","Say yes: approved tools, under our policy, and a person reviews the work"],a:2,e:"Always tell the truth: we use approved tools under our policy, and a person reviews all work."},
+ {q:"You realise you pasted a customer list into an AI tool by mistake. What now?",o:["Tell Priya the same day","Delete the chat and say nothing","Wait to see if anything happens"],a:0,e:"Report it the same day. Reporting is never punished; hiding it is the real breach."},
+ {q:"A shipper emails you a commercial invoice with their client's name and prices. Can you paste it into Grammarly to tidy up your reply?",o:["Yes, Grammarly is on the approved list","Yes, if you only paste the prices","No: a commercial invoice is Red, and Grammarly is approved for Green only"],a:2,e:"Commercial invoices are client documents, so they're Red and never go into any AI tool. Grammarly is approved for Green data only anyway."},
+ {q:"You're not sure whether a document is Amber or Red. What do you do?",o:["Treat it as Amber","Treat it as Red and ask","Split it in half"],a:1,e:"When in doubt, treat it as Red and ask before using any AI tool."}
+];
+const app=document.getElementById('app'),prog=document.getElementById('prog');
+let i=0,score=0,started=false;const sr=document.getElementById('sr');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function show(){
+ prog.style.width=(i/Q.length*100)+'%';
+ const x=Q[i];
+ app.innerHTML='<div class="q"><p class="count">Question '+(i+1)+' of '+Q.length+'</p><h2 id="qt" tabindex="-1">'+esc(x.q)+'</h2><div class="opts" role="group" aria-labelledby="qt">'+x.o.map((t,k)=>'<button class="opt" data-k="'+k+'">'+esc(t)+'</button>').join('')+'</div><div id="after"></div></div>';
+ app.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>pick(+b.dataset.k)));
+ if(started)document.getElementById('qt').focus();
+}
+function pick(k){
+ const x=Q[i],bs=app.querySelectorAll('.opt'),right=k===x.a;
+ if(right)score++;
+ sr.textContent=(right?'Correct. ':'Not quite. ')+x.e;
+ bs.forEach((b,n)=>{b.disabled=true;if(n===x.a)b.classList.add('ok');else if(n===k)b.classList.add('no')});
+ bs[x.a].textContent+=' (correct answer)';
+ if(!right)bs[k].textContent+=' (your answer)';
+ const last=i===Q.length-1;
+ document.getElementById('after').innerHTML='<p class="fb '+(right?'ok':'no')+'"><b>'+(right?'Correct.':'Not quite.')+'</b> '+esc(x.e)+'</p><button class="btn" id="next">'+(last?'See my score':'Next question')+'</button>';
+ const n=document.getElementById('next');n.addEventListener('click',()=>{started=true;i++;i<Q.length?show():done()});n.focus();
+}
+function done(){
+ prog.style.width='100%';
+ const pass=score>=8;
+ app.innerHTML='<div class="res"><p class="count">Your score</p><p class="score">'+score+' / '+Q.length+'</p><h2 tabindex="-1" id="rh">'+(pass?'You passed.':'Not yet: 8 is the pass mark.')+'</h2><p>'+(pass?'Type your name for a completion note you can screenshot and send to your manager.':'Go back over the slides on data colours and approved tools, then try again.')+'</p>'+(pass?'<label for="nm">Your name</label><input id="nm" autocomplete="name"><div class="cert" id="cert"></div>':'')+'<div class="row"><button class="btn alt" id="again">Try again</button></div></div>';
+ document.getElementById('again').addEventListener('click',()=>{started=true;i=0;score=0;sr.textContent='';show()});
+ document.getElementById('rh').focus();
+ if(pass){
+  const nm=document.getElementById('nm'),c=document.getElementById('cert');
+  nm.addEventListener('input',()=>{const v=nm.value.trim();const d=new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});c.style.display=v?'block':'none';c.innerHTML='<b>'+esc(v)+'</b> completed Tamarind Freight Co AI staff training on '+esc(d)+' with a score of '+score+' / '+Q.length+'.'});
+ }
+}
+show();
+}
+</script>
+</body>
+</html>

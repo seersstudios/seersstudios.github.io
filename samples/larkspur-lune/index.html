@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Larkspur &amp; Lune, birthday bouquet finder (sample)</title>
+<meta name="description" content="A sample florist website by Seers Studios with a birthday bouquet finder: birth flower, zodiac flower and the language of flowers, matched to what the shop has in stock.">
+<meta name="theme-color" content="#3d5a47">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fbf7f4;--ink:#24302a;--soft:#4f5d55;--sage:#3d5a47;--sage2:#dfe9df;--rose:#a8235f;--rose2:#f8dde8;--card:#fff;--line:#dcd6cf;--focus:#a8235f}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:var(--rose)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:10px 14px;z-index:9}
+.skip:focus{left:12px;top:12px}
+.demo{background:var(--rose2);color:#5c1235;text-align:center;font-size:14.5px;padding:8px 16px}
+header.hero{background:var(--sage);color:#f3f7f2;padding:40px max(5vw,18px) 48px}
+.w{max-width:860px;margin:0 auto}
+.brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;letter-spacing:.04em;margin:0 0 18px;display:flex;align-items:center;gap:10px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.1;margin:0 0 .4em}
+h1{font-size:clamp(38px,8vw,60px)}
+h2{font-size:clamp(30px,5vw,40px)}
+h3{font-size:26px}
+.hero p{color:#d6e3d6;max-width:36em;font-size:18px;margin:0 0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:999px;font:600 16px Inter,system-ui,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.primary{background:var(--rose);color:#fff}
+.btn.light{background:#fff;color:var(--sage)}
+.btn.ghost{background:transparent;color:var(--sage);border-color:var(--sage)}
+main{padding:36px max(5vw,18px) 64px}
+section{margin-bottom:48px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+fieldset{border:0;padding:0;margin:0 0 20px}
+legend{font-weight:600;margin-bottom:8px;padding:0}
+label{font-weight:600;display:block;margin-bottom:6px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+select{width:100%;min-height:48px;font:16px Inter,system-ui,sans-serif;color:var(--ink);background:#fff;border:2px solid #8f9a92;border-radius:12px;padding:10px 12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{font-weight:500;margin:0}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:2px solid #8f9a92;border-radius:999px;background:#fff;cursor:pointer}
+.chips input:checked+span{background:var(--sage);border-color:var(--sage);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--focus);outline-offset:3px}
+.hint{color:var(--soft);font-size:15px;margin:6px 0 0}
+#result{margin-top:28px}
+#result:empty{display:none}
+.res-head{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.tag{background:var(--sage2);color:var(--sage);border-radius:999px;padding:4px 12px;font-size:14.5px;font-weight:600}
+.stems{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:12px}
+.stems li{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px}
+.dot{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:22px}
+.stems b{display:block}
+.stems .why{color:var(--soft);font-size:15.5px}
+.note{background:var(--rose2);border-radius:14px;padding:12px 16px;font-size:15.5px;margin:0 0 16px}
+.message{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:22px;line-height:1.35;background:#fff;border-left:4px solid var(--rose);padding:14px 18px;border-radius:0 14px 14px 0;margin:0 0 18px}
+.sizes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 18px}
+.sizes div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center}
+.sizes b{display:block;font-size:20px}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid3 .card{padding:20px}
+footer{background:#24302a;color:#d6e3d6;padding:32px max(5vw,18px);font-size:15px}
+footer a{color:#f8dde8}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:640px){.row,.grid3{grid-template-columns:1fr}.sizes{grid-template-columns:1fr}.card{padding:18px}}
+@media (prefers-reduced-motion:no-preference){#result>*{animation:rise .35s ease both}@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
+@media print{.demo,.btn,header.hero p,#finder form{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#finder">Skip to the bouquet finder</a>
+<p class="demo">Sample site by <a href="/business/">Seers Studios</a>. Larkspur &amp; Lune is a fictional flower shop.</p>
+
+<header class="hero">
+ <div class="w">
+  <p class="brand"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="none" stroke="#f8dde8" stroke-width="2"/><path d="M19 7a8 8 0 1 0 0 14 6.5 6.5 0 1 1 0-14z" fill="#f8dde8"/></svg>Larkspur &amp; Lune</p>
+  <h1>Flowers that say what you mean</h1>
+  <p>Hand-tied bouquets, made fresh each morning. Tell us whose birthday it is and we'll build a bouquet from their birth flower, their star sign and the old language of flowers.</p>
+  <a class="btn light" href="#finder">Find a birthday bouquet</a>
+ </div>
+</header>
+
+<main>
+ <div class="w">
+
+ <section id="finder" aria-labelledby="finder-h">
+  <h2 id="finder-h">Birthday bouquet finder</h2>
+  <p>Three quick choices. Your bouquet only uses flowers we have in the shop this week.</p>
+  <div class="card">
+   <form id="f" novalidate>
+    <fieldset>
+     <legend>Their birthday</legend>
+     <div class="row">
+      <div><label for="month">Month</label><select id="month" required></select></div>
+      <div><label for="day">Day</label><select id="day" required></select></div>
+     </div>
+     <p class="hint">No year needed.</p>
+    </fieldset>
+    <fieldset>
+     <legend>What's the occasion?</legend>
+     <div class="chips" id="occasions"></div>
+    </fieldset>
+    <fieldset>
+     <legend>Colour mood</legend>
+     <div class="chips" id="moods"></div>
+    </fieldset>
+    <button class="btn primary" type="submit">Build my bouquet</button>
+   </form>
+   <div id="result" tabindex="-1" aria-live="polite"></div>
+  </div>
+ </section>
+
+ <section aria-labelledby="how-h">
+  <h2 id="how-h">How we choose</h2>
+  <div class="grid3">
+   <div class="card"><h3>Birth flower</h3><p>Every month has its traditional flower. It sits at the heart of the bouquet.</p></div>
+   <div class="card"><h3>Star sign</h3><p>A flower long linked to their zodiac sign is woven through as the accent.</p></div>
+   <div class="card"><h3>Meaning</h3><p>The rest is chosen for what it says, from the Victorian language of flowers.</p></div>
+  </div>
+ </section>
+
+ <section aria-labelledby="visit-h">
+  <h2 id="visit-h">Order or visit</h2>
+  <p>Open Tuesday to Saturday, 8am to 6pm. Same-day delivery on orders placed before noon.</p>
+  <p><a class="btn ghost" href="mailto:orders@larkspurlune.example?subject=Bouquet%20order">Email an order</a></p>
+ </section>
+
+ </div>
+</main>
+
+<footer>
+ <div class="w">
+  <p>Larkspur &amp; Lune is a fictional shop. This sample was built by <a href="/business/">Seers Studios</a>, which makes fast, phone-friendly websites for small businesses. Flower meanings and zodiac associations are traditional and vary between sources.</p>
+ </div>
+</footer>
+
+<script>
+/* ===== Shop settings: each florist edits only this block ===== */
+const SHOP = {
+  name: "Larkspur & Lune",
+  orderEmail: "orders@larkspurlune.example",
+  currency: "$",
+  sizes: [["Petite", 45], ["Classic", 65], ["Grand", 95]],
+  // Flowers in the shop this week. Remove a name when it runs out; add one when it arrives.
+  inStock: ["carnation","rose","tulip","freesia","sweet pea","daisy","sunflower","hydrangea","peony",
+            "lisianthus","ranunculus","chrysanthemum","aster","larkspur","iris","lavender","orchid",
+            "stock","gypsophila","eucalyptus","waxflower","lily","alstroemeria","snapdragon"]
+};
+
+/* ===== Flower book: meanings from the Victorian language of flowers ===== */
+const F = {
+  "carnation":{m:"fascination and a love that lasts",c:["#f2a7c0","#fff"],e:"🌸"},
+  "snowdrop":{m:"hope",c:["#ffffff"],e:"🤍"},
+  "violet":{m:"faithfulness",c:["#8e6bbf"],e:"💜"},
+  "primrose":{m:"young love",c:["#f5e27a"],e:"💛"},
+  "daffodil":{m:"new beginnings",c:["#f7d046"],e:"🌼"},
+  "daisy":{m:"innocence and cheer",c:["#ffffff","#f7d046"],e:"🌼"},
+  "sweet pea":{m:"blissful pleasure and thanks",c:["#e7b4e0"],e:"🌸"},
+  "lily of the valley":{m:"the return of happiness",c:["#ffffff"],e:"🤍"},
+  "rose":{m:"love and admiration",c:["#d4415f","#f2a7c0","#fff"],e:"🌹"},
+  "honeysuckle":{m:"devoted affection",c:["#f6e2a0"],e:"💛"},
+  "larkspur":{m:"an open heart and lightness",c:["#7a8fd6"],e:"💙"},
+  "gladiolus":{m:"strength of character",c:["#e8615a"],e:"❤️"},
+  "poppy":{m:"imagination",c:["#e8615a"],e:"❤️"},
+  "aster":{m:"patience and love",c:["#9b86d6"],e:"💜"},
+  "marigold":{m:"warmth and creativity",c:["#f39a2c"],e:"🧡"},
+  "cosmos":{m:"harmony",c:["#f2a7c0"],e:"🌸"},
+  "chrysanthemum":{m:"joy and long life",c:["#f7d046","#fff"],e:"🌼"},
+  "narcissus":{m:"hope and renewal",c:["#ffffff"],e:"🤍"},
+  "holly":{m:"protection and good cheer",c:["#2f6b3b"],e:"🌿"},
+  "lavender":{m:"devotion and calm",c:["#a48ad6"],e:"💜"},
+  "sunflower":{m:"adoration and loyalty",c:["#f7c62f"],e:"🌻"},
+  "hydrangea":{m:"heartfelt gratitude",c:["#9fb8e6","#e7b4e0"],e:"💙"},
+  "peony":{m:"good fortune and romance",c:["#f2a7c0"],e:"🌸"},
+  "pansy":{m:"loving thoughts",c:["#8e6bbf"],e:"💜"},
+  "orchid":{m:"rare beauty and strength",c:["#d9a6e6","#fff"],e:"🤍"},
+  "tulip":{m:"perfect love",c:["#e8615a","#f2a7c0","#f7d046"],e:"🌷"},
+  "freesia":{m:"friendship and trust",c:["#f7d046","#fff"],e:"💛"},
+  "ranunculus":{m:"charm and radiance",c:["#f39a6f","#f2a7c0"],e:"🧡"},
+  "lisianthus":{m:"appreciation",c:["#b9a3e3","#fff"],e:"💜"},
+  "iris":{m:"hope and wisdom",c:["#6f7fd0"],e:"💙"},
+  "stock":{m:"lasting beauty",c:["#f2c6dc","#fff"],e:"🌸"},
+  "gypsophila":{m:"everlasting love",c:["#ffffff"],e:"🤍"},
+  "eucalyptus":{m:"protection",c:["#8fb3a0"],e:"🌿"},
+  "waxflower":{m:"lasting success",c:["#f6dbe6"],e:"🌸"},
+  "lily":{m:"purity and peace",c:["#ffffff"],e:"🤍"},
+  "alstroemeria":{m:"friendship and devotion",c:["#f39a6f","#f2a7c0"],e:"🧡"},
+  "snapdragon":{m:"grace and strength",c:["#f2a7c0","#f7d046"],e:"🌸"},
+  "buttercup":{m:"cheerfulness",c:["#f7d046"],e:"💛"}
+};
+
+/* Traditional birth flowers (first is the main one). */
+const BIRTH = [["carnation","snowdrop"],["violet","primrose"],["daffodil"],["daisy","sweet pea"],
+  ["lily of the valley"],["rose","honeysuckle"],["larkspur"],["gladiolus","poppy"],
+  ["aster"],["marigold","cosmos"],["chrysanthemum"],["narcissus","holly"]];
+
+/* Zodiac flowers, one traditional association per sign. */
+const SIGNS = [ // [name, start month (1-12), start day, flowers]
+  ["Capricorn",12,22,["pansy","carnation"]],["Aquarius",1,20,["orchid"]],["Pisces",2,19,["iris","poppy"]],
+  ["Aries",3,21,["honeysuckle","snapdragon"]],["Taurus",4,20,["rose","poppy"]],["Gemini",5,21,["lavender"]],
+  ["Cancer",6,21,["larkspur","rose"]],["Leo",7,23,["sunflower","marigold"]],["Virgo",8,23,["aster","buttercup"]],
+  ["Libra",9,23,["hydrangea","rose"]],["Scorpio",10,23,["peony","chrysanthemum"]],["Sagittarius",11,22,["carnation"]]
+];
+
+/* When a flower isn't in stock, use one that carries a similar meaning. */
+const SWAP = {"snowdrop":"iris","violet":"lisianthus","primrose":"freesia","daffodil":"tulip",
+  "lily of the valley":"stock","honeysuckle":"freesia","gladiolus":"snapdragon","poppy":"ranunculus",
+  "marigold":"ranunculus","cosmos":"alstroemeria","narcissus":"iris","holly":"eucalyptus",
+  "pansy":"lisianthus","buttercup":"ranunculus","aster":"lisianthus","larkspur":"iris","lavender":"lisianthus",
+  "chrysanthemum":"alstroemeria","peony":"ranunculus","orchid":"lily","hydrangea":"stock"};
+
+const OCC = {
+  "Birthday":{fill:["freesia","alstroemeria"],line:"to many more bright years"},
+  "Romance":{fill:["tulip","rose"],line:"with all my love"},
+  "Thank you":{fill:["sweet pea","hydrangea"],line:"with a full and grateful heart"},
+  "Congratulations":{fill:["sunflower","waxflower"],line:"you earned every bit of this"},
+  "Get well":{fill:["iris","daisy"],line:"sending you hope and gentle days"}
+};
+const MOOD = {
+  "Soft pastels":{green:"eucalyptus",air:"gypsophila"},
+  "Bright and bold":{green:"eucalyptus",air:"waxflower"},
+  "All white":{green:"eucalyptus",air:"gypsophila"},
+  "Surprise me":{green:"eucalyptus",air:"waxflower"}
+};
+
+const has = n => SHOP.inStock.includes(n);
+function pick(n){ if(has(n)) return {n,swapped:null}; const s=SWAP[n]; if(s&&has(s)) return {n:s,swapped:n}; return null; }
+function cap(s){return s.charAt(0).toUpperCase()+s.slice(1);}
+function sign(m,d){ // m 1-12
+  let r=SIGNS[0];
+  for(const s of SIGNS){ if(m>s[1]||(m===s[1]&&d>=s[2])) r=s; }
+  if(m===12&&d>=22) r=SIGNS[0];
+  return r;
+}
+const MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const DAYS=[31,29,31,30,31,30,31,31,30,31,30,31];
+
+/* Build the form */
+const $m=document.getElementById("month"), $d=document.getElementById("day");
+$m.innerHTML='<option value="">Choose a month</option>'+MONTHS.map((n,i)=>`<option value="${i+1}">${n}</option>`).join("");
+function fillDays(){const max=DAYS[($m.value||1)-1];const cur=$d.value;$d.innerHTML='<option value="">Choose a day</option>'+Array.from({length:max},(_,i)=>`<option${String(i+1)===cur?" selected":""}>${i+1}</option>`).join("");}
+fillDays(); $m.addEventListener("change",fillDays);
+function chips(id,name,list,def){document.getElementById(id).innerHTML=list.map(v=>`<label><input type="radio" name="${name}" value="${v}"${v===def?" checked":""}><span>${v}</span></label>`).join("");}
+chips("occasions","occ",Object.keys(OCC),"Birthday");
+chips("moods","mood",Object.keys(MOOD),"Soft pastels");
+
+function bouquet(m,d,occ,mood){
+  const used=new Set(), stems=[], notes=[];
+  function add(n,role,why){ const p=pick(n); if(!p||used.has(p.n)) return false; used.add(p.n);
+    stems.push({n:p.n,role,why:p.swapped?`in place of ${p.swapped} (${why}), which isn't in the shop this week`:why}); return true; }
+  const birth=BIRTH[m-1], sg=sign(m,d);
+  birth.some(n=>add(n,"Birth flower",`${MONTHS[m-1]}'s flower`)) ;
+  sg[3].some(n=>add(n,"Star sign",`a traditional flower for ${sg[0]}`));
+  OCC[occ].fill.some(n=>add(n,"For the occasion",occ.toLowerCase()));
+  add(MOOD[mood].air,"Airy filler","adds softness and space");
+  add(MOOD[mood].green,"Greenery","frames the bouquet");
+  return {stems,notes,sg:sg[0]};
+}
+function colourWord(mood){return {"Soft pastels":"in soft pastel tones","Bright and bold":"in bright, bold colours","All white":"in whites and creams","Surprise me":"in whatever looks best today"}[mood];}
+
+const $r=document.getElementById("result");
+document.getElementById("f").addEventListener("submit",e=>{
+  e.preventDefault();
+  const m=+$m.value, d=+$d.value;
+  if(!m||!d){$r.innerHTML='<p class="note" role="alert">Please choose their birthday month and day.</p>';($m.value?$d:$m).focus();return;}
+  const occ=document.querySelector('input[name="occ"]:checked').value, mood=document.querySelector('input[name="mood"]:checked').value;
+  const b=bouquet(m,d,occ,mood);
+  const heart=b.stems.filter(s=>s.role!=="Greenery"&&s.role!=="Airy filler");
+  const meaning=heart.map(s=>F[s.n].m);
+  const msg=`${cap(heart[0].n)} for ${meaning[0]}${heart[1]?`, ${heart[1].n} for ${meaning[1]}`:""}${heart[2]?` and ${heart[2].n} for ${meaning[2]}`:""}: ${OCC[occ].line}.`;
+  const sizes=SHOP.sizes.map(([n,p])=>`<div><span>${n}</span><b>${SHOP.currency}${p}</b></div>`).join("");
+  const order=`Hello ${SHOP.name}, I'd like a ${occ.toLowerCase()} bouquet for a ${MONTHS[m-1]} ${d} birthday (${b.sg}), ${colourWord(mood)}: ${b.stems.map(s=>s.n).join(", ")}. Card message: "${msg}" Size: `;
+  $r.innerHTML=`
+   <h3>Their bouquet</h3>
+   <div class="res-head"><span class="tag">${MONTHS[m-1]} ${d}</span><span class="tag">${b.sg}</span><span class="tag">${occ}</span><span class="tag">${mood}</span></div>
+   <ul class="stems">${b.stems.map(s=>`<li><span class="dot" style="background:${F[s.n].c[0]==="#ffffff"?"#eef0ec":F[s.n].c[0]+"33"}" aria-hidden="true">${F[s.n].e}</span><div><b>${cap(s.n)}</b><span class="why">${s.role}: ${s.why}. It means ${F[s.n].m}.</span></div></li>`).join("")}</ul>
+   ${b.notes.map(n=>`<p class="note">${n}</p>`).join("")}
+   <p class="hint">We'll pick each flower ${colourWord(mood)}.</p>
+   <p><b>Suggested card message</b></p>
+   <p class="message">${msg}</p>
+   <div class="sizes">${sizes}</div>
+   <div class="actions">
+    <a class="btn primary" href="mailto:${SHOP.orderEmail}?subject=${encodeURIComponent("Birthday bouquet order")}&body=${encodeURIComponent(order)}">Order this bouquet</a>
+    <button class="btn ghost" type="button" id="copy">Copy card message</button>
+   </div>
+   <p class="sr" id="copied" aria-live="polite"></p>`;
+  $r.focus();
+  document.getElementById("copy").addEventListener("click",async()=>{
+    const out=document.getElementById("copied");
+    try{await navigator.clipboard.writeText(msg);out.textContent="Card message copied.";out.className="hint";}
+    catch(_){out.textContent="Copying isn't available here. Press and hold the message to copy it.";out.className="hint";}
+  });
+});
+</script>
+</body>
+</html>

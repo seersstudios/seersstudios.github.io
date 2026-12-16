@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Circle Drive Dental sample redesign</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f8f9;--ink:#13262f;--soft:#4a5d66;--teal:#1d4f8c;--tealdk:#143a68;--mint:#e4ecf7;--sun:#f2c35e;--line:#d6e3e6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+a{color:inherit}a:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(40px,7vw,88px) max(5vw,18px)}.wrap{max-width:1100px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:12px;font-weight:600;text-decoration:none;font-size:16px;text-align:center}
+.btn.p{background:var(--teal);color:#fff}.btn.s{border:1.5px solid var(--ink)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+h2{font-size:clamp(30px,5vw,44px)}.lead{color:var(--soft);max-width:62ch}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.sample{background:#fbecc4;color:#2a2112;font-size:14px;padding:10px max(5vw,18px);text-align:center}.sample a{font-weight:600}
+header{position:sticky;top:0;z-index:5;background:rgba(245,248,249,.97);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(5vw,18px)}
+.logo{font-family:Fraunces,serif;font-size:22px;text-decoration:none;color:var(--teal);line-height:1.15}.logo small{display:block;font-family:Inter,sans-serif;font-size:12px;color:var(--soft);letter-spacing:.04em}
+.call{white-space:nowrap;text-decoration:none;font-weight:600;background:var(--teal);color:#fff;border-radius:10px;padding:10px 14px;font-size:15px}
+nav{display:flex;gap:2px}nav a{text-decoration:none;color:var(--soft);font-size:15px;padding:10px 12px;border-radius:10px}
+nav a:hover{background:var(--mint);color:var(--ink)}
+@media(max-width:760px){nav{display:none}}
+
+.hero{background:linear-gradient(160deg,var(--tealdk),var(--teal));color:#fff}
+.hero h1{font-size:clamp(38px,7vw,68px);max-width:16ch}
+.hero p{font-size:18px;color:#dbe6f5;max-width:52ch;margin:18px 0 28px}
+.pill{display:inline-block;font-size:14px;color:#fde7b4;border:1px solid #5b7fb0;border-radius:999px;padding:4px 12px;margin-bottom:18px}
+.hero .btn.p{background:var(--sun);color:var(--tealdk)}.hero .btn.s{border-color:#fff;color:#fff}
+.hero a:focus-visible,.visit a:focus-visible{outline-color:var(--sun)}
+
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:28px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.card h3{font-size:22px;color:var(--teal)}
+.card ul{margin:10px 0 0;padding-left:20px;color:var(--soft)}.card li{padding:2px 0}
+
+.doc{background:var(--mint)}
+.doc .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,5vw,56px);align-items:center}
+.doc .links{display:grid;gap:12px}
+.doc .links a{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-decoration:none;font-weight:600}
+.doc .links a span{color:var(--soft);font-weight:400;font-size:14px}
+@media(max-width:760px){.doc .wrap{grid-template-columns:1fr}}
+
+.visit{background:var(--tealdk);color:#eaf0f8}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,60px)}
+.hours{list-style:none;padding:0;margin:20px 0 0}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid #345a8c}
+dl{margin:20px 0 0;display:grid;gap:16px}dt{font-size:14px;color:var(--sun)}dd{margin:2px 0 0;font-size:17px;overflow-wrap:anywhere}
+.visit a{color:#fff}dd a{display:inline-block;padding:8px 0}
+@media(max-width:760px){.visit .wrap{grid-template-columns:1fr}}
+
+.book{text-align:center}
+.book p{max-width:52ch;margin:12px auto 24px;color:var(--soft)}
+.book .btns{justify-content:center}
+footer{padding:26px max(5vw,18px);font-size:14px;color:var(--soft);text-align:center}
+</style>
+</head>
+<style>.ins{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:18px 0 0}.ins li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:500}.note{font-size:15px;color:#c9d7ec}</style>
+</head>
+<body>
+<div class="sample" role="note">Sample redesign made by <a href="https://seersstudios.github.io">Seers Studios</a> to show an idea. This is not the official Circle Drive Dental website: visit <a href="https://www.circledrivedental.com/">circledrivedental.com</a>.</div>
+<header><div class="wrap">
+  <a class="logo" href="#top">Circle Drive Dental<small>ROCHESTER, MN</small></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#patients">Patients</a><a href="#visit">Hours &amp; location</a></nav>
+  <a class="call" href="tel:+15072892055">Call us</a>
+</div></header>
+
+<main>
+<section class="hero band" id="top"><div class="wrap">
+  <span class="pill">Family &amp; cosmetic dentistry · Rochester, MN</span>
+  <h1>General &amp; cosmetic dentists in Rochester, MN</h1>
+  <p>Welcome to Circle Drive Dental, your home for family &amp; cosmetic dentistry in Rochester, MN. We see patients of all ages, from 1 to 101!</p>
+  <div class="btns"><a class="btn p" href="https://www.circledrivedental.com/contact-us">Schedule an appointment</a><a class="btn s" href="tel:+15072892055">Call (507) 289-2055</a></div>
+</div></section>
+
+<section class="band" id="services"><div class="wrap">
+  <h2>Our services</h2>
+  <p class="lead">General, cosmetic and emergency dentistry, plus Invisalign.</p>
+  <div class="cols">
+    <div class="card"><h3>General dentistry</h3><ul><li>Exams</li><li>Cleanings</li><li>Fillings</li><li>Root canals</li><li>Extractions</li><li>Crowns</li></ul></div>
+    <div class="card"><h3>Cosmetic dentistry</h3><ul><li>Bridges</li><li>Teeth whitening</li><li>Dentures</li><li>Veneers</li></ul></div>
+    <div class="card"><h3>Also offered</h3><ul><li>Emergency dental services</li><li>Invisalign</li></ul></div>
+  </div>
+</div></section>
+
+<section class="doc band" id="patients"><div class="wrap">
+  <div>
+    <h2>For patients</h2>
+    <p class="lead">Request a visit, or print your forms before you arrive. These buttons go to the practice’s existing pages and forms.</p>
+    <p class="lead" style="margin-top:18px"><b>Insurance we work with</b></p>
+    <ul class="ins"><li>Aetna</li><li>Delta Dental</li><li>MetLife</li><li>UnitedHealthcare</li><li>Ameritas Dental</li></ul>
+  </div>
+  <div class="links">
+    <a href="https://www.circledrivedental.com/contact-us">Request an Appointment <span>Send a request →</span></a>
+    <a href="https://irp.cdn-website.com/fc8ec037/files/uploaded/NewPatientForms.pdf">New Patient Form <span>PDF →</span></a>
+    <a href="https://irp.cdn-website.com/fc8ec037/files/uploaded/medical%20history%20with%20signature%20line.pdf">Medical History Form <span>PDF →</span></a>
+  </div>
+</div></section>
+
+<section class="visit band" id="visit"><div class="wrap">
+  <div>
+    <h2>Office hours</h2>
+    <ul class="hours">
+      <li><span>Monday</span><span>8:00 am – 5:00 pm</span></li>
+      <li><span>Tuesday – Thursday</span><span>7:00 am – 5:00 pm</span></li>
+      <li><span>Friday</span><span>Please call to confirm</span></li>
+    </ul>
+    <p class="note">Friday hours: please call the office before you come in.</p>
+  </div>
+  <div>
+    <h2>Find us</h2>
+    <dl>
+      <div><dt>Address</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=2633+Superior+Drive+NW+Suite+200+Rochester+MN+55901">2633 Superior Drive NW, Suite 200<br>Rochester, MN 55901</a></dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+15072892055">(507) 289-2055</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:info@circledrivedental.com">info@circledrivedental.com</a></dd></div>
+      <div><dt>Follow</dt><dd><a href="https://www.facebook.com/circledrivedentalmn">Facebook</a></dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section class="book band" id="book"><div class="wrap">
+  <h2>Ready to book?</h2>
+  <p>Send an appointment request or give the office a call.</p>
+  <div class="btns"><a class="btn p" href="https://www.circledrivedental.com/contact-us">Schedule an appointment</a><a class="btn s" href="tel:+15072892055">Call (507) 289-2055</a></div>
+</div></section>
+</main>
+<footer>Sample redesign by Seers Studios · Practice details taken from Circle Drive Dental’s own public website · Appointment and form links go to the practice’s existing pages</footer>
+</body>
+</html>

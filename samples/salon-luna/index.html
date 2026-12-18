@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Salon Luna sample redesign</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f6f3f7;--ink:#1c1a1f;--soft:#57515c;--lilac:#ece2f0;--plum:#6b3f7a;--plumdk:#52305e;--night:#1d1a22;--line:#e2d9e6;--glow:#d9bde4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+a{color:inherit}a:focus-visible{outline:3px solid var(--plum);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(40px,7vw,88px) max(5vw,18px)}.wrap{max-width:1100px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px;text-align:center}
+.btn.p{background:var(--plumdk);color:#fff}.btn.s{border:1.5px solid var(--ink)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+h2{font-size:clamp(36px,5.4vw,54px)}.lead{color:var(--soft);max-width:62ch}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.sample{background:#f1e6c9;color:#2a2112;font-size:14px;padding:10px max(5vw,18px);text-align:center}.sample a{font-weight:600}
+header{position:sticky;top:0;z-index:5;background:rgba(246,243,247,.97);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(5vw,18px)}
+.logo{display:inline-flex;flex-direction:column;justify-content:center;min-height:44px;font-family:"Cormorant Garamond",serif;font-size:28px;font-weight:600;text-decoration:none;letter-spacing:.08em;line-height:1}.logo span{font-size:13px;font-family:Inter,sans-serif;font-weight:500;letter-spacing:.18em;color:var(--plumdk);margin-top:3px}
+nav{display:flex;gap:2px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--soft);font-size:15px;padding:10px 12px;border-radius:999px}
+nav a:hover{background:var(--lilac);color:var(--ink)}
+@media(max-width:640px){nav a.h{display:none}}
+
+.hero{background:var(--night);color:#fff}
+.hero h1{font-size:clamp(46px,9vw,86px);max-width:14ch}.hero h1 em{color:var(--glow);font-weight:500}
+.hero p{font-size:18px;color:#e4dde8;max-width:52ch;margin:18px 0 28px}
+.pill{display:inline-block;font-size:14px;color:var(--glow);border:1px solid #5d4a66;border-radius:999px;padding:4px 12px;margin-bottom:18px}
+.hero .btn.p{background:var(--glow);color:var(--night)}.hero .btn.s{border-color:#fff;color:#fff}
+.hero a:focus-visible,.visit a:focus-visible{outline-color:var(--glow)}
+
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin-top:28px;list-style:none;padding:0}
+.svc li{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;font-weight:600}
+.svc li span{display:block;font-weight:400;color:var(--soft);font-size:15px;margin-top:2px}
+
+.prices{background:var(--lilac)}
+.plist{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 28px}
+.plist li{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid #d6c8dc}
+.plist b{font-weight:500}.plist span{font-weight:600;white-space:nowrap}
+.plist li.wrapit{flex-wrap:wrap}.plist li.wrapit span{white-space:normal}
+.small{font-size:15px;color:var(--soft);max-width:66ch}
+
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,60px);align-items:start}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.card h3{font-size:28px}.card p{margin:8px 0 0;color:var(--soft)}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+.brands{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.brands a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:52px;padding:10px 18px;background:#fff;border:1px solid var(--line);border-radius:14px;text-decoration:none;font-weight:600}
+.brands a small{font-weight:400;color:var(--soft);font-size:14px}
+
+.visit{background:var(--night);color:#f0ecf2}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,60px)}
+dl{margin:20px 0 0;display:grid;gap:16px}dt{font-size:14px;color:var(--glow)}dd{margin:2px 0 0;font-size:17px;overflow-wrap:anywhere}
+.visit p{color:#d6cfda;font-size:15px}.visit a{color:#fff}
+.visit dd a{display:inline-block;padding:12px 0}
+@media(max-width:760px){.visit .wrap{grid-template-columns:1fr}}
+.visit .btn.s{border-color:#fff;color:#fff;margin-top:8px}
+
+.book{text-align:center}
+.book p{max-width:50ch;margin:12px auto 24px;color:var(--soft)}
+.book .btns{justify-content:center}
+footer{padding:26px max(5vw,18px);font-size:14px;color:var(--soft);text-align:center}
+</style>
+</head>
+<body>
+<div class="sample" role="region" aria-label="Sample notice">Sample redesign made by <a href="https://seersstudios.github.io">Seers Studios</a> to show an idea. This is not the official Salon Luna website: visit <a href="https://www.salonlunamidwest.com/">salonlunamidwest.com</a>.</div>
+<header><div class="wrap">
+  <a class="logo" href="#top">SALON LUNA<span>LAWRENCE, KS</span></a>
+  <nav aria-label="Main"><a href="#services" class="h">Services</a><a href="#prices" class="h">Prices</a><a href="#about" class="h">About</a><a href="#book">Book</a></nav>
+</div></header>
+
+<main>
+<section class="hero band" id="top"><div class="wrap">
+  <span class="pill">Four private suites · Lawrence, Kansas</span>
+  <h1>A full service salon, <em>where it's all about you!</em></h1>
+  <p>Hair, make-up, wax, lash and extensions (Hair U Wear), in four private suites for a personalized, confidential experience.</p>
+  <div class="btns"><a class="btn p" href="tel:+19132070865">Call 913-207-0865</a><a class="btn s" href="mailto:Shannonsalon@gmail.com">Email the salon</a></div>
+</div></section>
+
+<section class="band" id="services"><div class="wrap">
+  <h2>Services</h2>
+  <ul class="svc">
+    <li>Hair<span>Cuts, color, perms, partial and full highlights, shampoo and style</span></li>
+    <li>Bridal &amp; special occasions<span>Bridal updos, updos and bridal make-up</span></li>
+    <li>Make-up<span>Natural and bridal make-up application</span></li>
+    <li>Lash &amp; wax<span>Lash strips; brow, lip and chin waxing</span></li>
+    <li>Hair U Wear<span>Extensions, wigs and hair pieces. Ask about a free consultation.</span></li>
+  </ul>
+</div></section>
+
+<section class="prices band" id="prices"><div class="wrap">
+  <h2>Prices</h2>
+  <p class="lead">From Shannon Luna's price list.</p>
+  <ul class="plist">
+    <li><b>Women's haircut/style</b><span>$65</span></li>
+    <li><b>Men's haircut</b><span>$40</span></li>
+    <li><b>Kid's haircut (10 &amp; under)</b><span>$40</span></li>
+    <li><b>Shampoo/style</b><span>$45</span></li>
+    <li><b>Color only</b><span>$97</span></li>
+    <li><b>Color and haircut</b><span>$163</span></li>
+    <li><b>Partial highlight only</b><span>$97</span></li>
+    <li><b>Partial highlight and haircut</b><span>$163</span></li>
+    <li><b>Full highlight only</b><span>$135</span></li>
+    <li><b>Full highlight and haircut</b><span>$200</span></li>
+    <li><b>Additional color</b><span>$42</span></li>
+    <li><b>Perm only</b><span>from $97</span></li>
+    <li><b>Perm and haircut</b><span>from $163</span></li>
+    <li class="wrapit"><b>Bridal updo</b><span>$95 (additional charges may apply)</span></li>
+    <li><b>Updo</b><span>$85</span></li>
+    <li><b>Bridal make-up application</b><span>$95</span></li>
+    <li><b>Natural make-up application</b><span>$85</span></li>
+    <li><b>Lash strips</b><span>$20</span></li>
+    <li><b>Waxing (brow, lip, chin)</b><span>$15 each</span></li>
+    <li class="wrapit"><b>Hair U Wear</b><span>Prices vary: request a free consult</span></li>
+  </ul>
+  <div class="btns" style="margin-top:24px"><a class="btn s" href="https://www.salonlunamidwest.com/about-shannon">Shannon's page</a><a class="btn s" href="https://www.salonlunamidwest.com/hairuwear">About Hair U Wear</a></div>
+</div></section>
+
+<section class="band" id="about"><div class="wrap about">
+  <div>
+    <h2>Meet Shannon</h2>
+    <p class="lead">Salon Luna is a home for self-employed beauty professionals, each running their own business in a welcoming space.</p>
+    <div class="card" style="margin-top:22px">
+      <h3>Shannon Luna</h3>
+      <p>Founder. Licensed Cosmetologist, Kansas Board of Cosmetology. "I started my career in 2000 and have kept on going."</p>
+    </div>
+    <div class="btns" style="margin-top:20px"><a class="btn s" href="https://www.salonlunamidwest.com/explore-the-salon">Explore the salon</a></div>
+  </div>
+  <div>
+    <h3 style="font-size:30px">Products</h3>
+    <p class="small">Jack Winn and SeneGence products. Order through Shannon's own pages:</p>
+    <ul class="brands">
+      <li><a href="http://shannonluna.jackwinnpro.com">Jack Winn <small>Order online</small></a></li>
+      <li><a href="https://senesite.senegence.com/Shannonluna12">SeneGence <small>Order online</small></a></li>
+      <li><a href="https://www.salonlunamidwest.com/products">All products <small>Products page</small></a></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="visit band" id="visit"><div class="wrap">
+  <div>
+    <h2>Visit us</h2>
+    <dl>
+      <div><dt>Address</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=3010+Four+Wheel+Drive+Suite+3+Lawrence+KS+66047">Suite #3, 3010 Four Wheel Drive<br>Lawrence, KS 66047</a></dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+19132070865">913-207-0865</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:Shannonsalon@gmail.com">Shannonsalon@gmail.com</a></dd></div>
+      <div><dt>Follow</dt><dd><a href="http://www.instagram.com/salonlunamidwest/">Instagram</a> · <a href="http://www.facebook.com/salonlunamidwest">Facebook</a></dd></div>
+    </dl>
+  </div>
+  <div>
+    <h2>Join the team</h2>
+    <p>If you are a stylist, barber, massage therapist or esthetician who is interested in joining our team, contact Shannon! Stylists can rent one of the four private suites and run their own business.</p>
+    <a class="btn s" href="https://www.salonlunamidwest.com/available-suites">Available suites</a>
+  </div>
+</div></section>
+
+<section class="book band" id="book"><div class="wrap">
+  <h2>Book your visit</h2>
+  <p>Call or email to schedule, or to ask about a free consultation.</p>
+  <div class="btns"><a class="btn p" href="tel:+19132070865">Call 913-207-0865</a><a class="btn s" href="mailto:Shannonsalon@gmail.com">Email Shannon</a></div>
+</div></section>
+</main>
+<footer>Sample redesign by Seers Studios · Business details taken from Salon Luna's own public website · Product links go to the salon's existing Jack Winn and SeneGence pages</footer>
+</body>
+</html>

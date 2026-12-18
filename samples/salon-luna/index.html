@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
 <title>Salon Luna sample redesign</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,7 +13,7 @@
 :root{--paper:#f6f3f7;--ink:#1c1a1f;--soft:#57515c;--lilac:#ece2f0;--plum:#6b3f7a;--plumdk:#52305e;--night:#1d1a22;--line:#e2d9e6;--glow:#d9bde4}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif}
 h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
 a{color:inherit}a:focus-visible{outline:3px solid var(--plum);outline-offset:3px;border-radius:6px}
 .band{padding:clamp(40px,7vw,88px) max(5vw,18px)}.wrap{max-width:1100px;margin:0 auto}
@@ -22,13 +23,14 @@ a{color:inherit}a:focus-visible{outline:3px solid var(--plum);outline-offset:3px
 h2{font-size:clamp(36px,5.4vw,54px)}.lead{color:var(--soft);max-width:62ch}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-.sample{background:#f1e6c9;color:#2a2112;font-size:14px;padding:10px max(5vw,18px);text-align:center}.sample a{font-weight:600}
+.sample{background:#f1e6c9;color:#2a2112;font-size:14px;padding:10px max(5vw,18px);text-align:center}.sample a{font-weight:600;display:inline-block;padding:12px 4px;margin:-12px 0}
 header{position:sticky;top:0;z-index:5;background:rgba(246,243,247,.97);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(5vw,18px)}
-.logo{display:inline-flex;flex-direction:column;justify-content:center;min-height:44px;font-family:"Cormorant Garamond",serif;font-size:28px;font-weight:600;text-decoration:none;letter-spacing:.08em;line-height:1}.logo span{font-size:13px;font-family:Inter,sans-serif;font-weight:500;letter-spacing:.18em;color:var(--plumdk);margin-top:3px}
+.logo{display:inline-flex;flex-direction:column;justify-content:center;min-height:44px;font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;font-weight:600;text-decoration:none;letter-spacing:.08em;line-height:1}.logo span{font-size:13px;font-family:Inter,sans-serif;font-weight:500;letter-spacing:.18em;color:var(--plumdk);margin-top:3px}
 nav{display:flex;gap:2px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--soft);font-size:15px;padding:10px 12px;border-radius:999px}
 nav a:hover{background:var(--lilac);color:var(--ink)}
 @media(max-width:640px){nav a.h{display:none}}
+@media(max-width:380px){.logo{font-size:22px;letter-spacing:.05em}.logo span{font-size:11px}nav{flex-wrap:nowrap}nav a{padding:10px 8px}}
 
 .hero{background:var(--night);color:#fff}
 .hero h1{font-size:clamp(46px,9vw,86px);max-width:14ch}.hero h1 em{color:var(--glow);font-weight:500}
@@ -74,7 +76,7 @@ footer{padding:26px max(5vw,18px);font-size:14px;color:var(--soft);text-align:ce
 <div class="sample" role="region" aria-label="Sample notice">Sample redesign made by <a href="https://seersstudios.github.io">Seers Studios</a> to show an idea. This is not the official Salon Luna website: visit <a href="https://www.salonlunamidwest.com/">salonlunamidwest.com</a>.</div>
 <header><div class="wrap">
   <a class="logo" href="#top">SALON LUNA<span>LAWRENCE, KS</span></a>
-  <nav aria-label="Main"><a href="#services" class="h">Services</a><a href="#prices" class="h">Prices</a><a href="#about" class="h">About</a><a href="#book">Book</a></nav>
+  <nav aria-label="Main"><a href="#services" class="h">Services</a><a href="#prices">Prices</a><a href="#about" class="h">About</a><a href="#book">Book</a></nav>
 </div></header>
 
 <main>
@@ -130,7 +132,7 @@ footer{padding:26px max(5vw,18px);font-size:14px;color:var(--soft);text-align:ce
     <p class="lead">Salon Luna is a home for self-employed beauty professionals, each running their own business in a welcoming space.</p>
     <div class="card" style="margin-top:22px">
       <h3>Shannon Luna</h3>
-      <p>Founder. Licensed Cosmetologist, Kansas Board of Cosmetology. "I started my career in 2000 and have kept on going."</p>
+      <p>Licensed Cosmetologist, Kansas Board of Cosmetology. "I started my career in 2000 and have kept on going."</p>
     </div>
     <div class="btns" style="margin-top:20px"><a class="btn s" href="https://www.salonlunamidwest.com/explore-the-salon">Explore the salon</a></div>
   </div>

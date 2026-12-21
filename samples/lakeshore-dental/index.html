@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Lakeshore Dental sample redesign</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f9f3;--ink:#1b2a17;--soft:#4b5b46;--green:#3f6b12;--greendk:#2a4a0a;--lake:#e3efd6;--sun:#f3d36b;--line:#d7e3cb}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.12;margin:0}
+a{color:inherit}a:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(40px,7vw,88px) max(5vw,18px)}.wrap{max-width:1100px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:12px;font-weight:600;text-decoration:none;font-size:16px;text-align:center}
+.btn.p{background:var(--green);color:#fff}.btn.s{border:1.5px solid var(--ink)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+h2{font-size:clamp(30px,5vw,44px)}.lead{color:var(--soft);max-width:62ch}
+.lead a{display:inline-block;padding:10px 0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.sample{background:#fbecc4;color:#2a2112;font-size:14px;padding:10px max(5vw,18px);text-align:center}.sample a{font-weight:600;display:inline-block;padding:2px 0}
+header{position:sticky;top:0;z-index:5;background:rgba(246,249,243,.97);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(5vw,18px)}
+.logo{display:inline-block;padding:4px 0;font-family:Fraunces,serif;font-size:21px;text-decoration:none;color:var(--green);line-height:1.15}.logo small{display:block;font-family:Inter,sans-serif;font-size:12px;color:var(--soft);letter-spacing:.04em}
+.call{white-space:nowrap;text-decoration:none;font-weight:600;background:var(--green);color:#fff;border-radius:10px;padding:12px 14px;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+nav{display:flex;gap:2px}nav a{text-decoration:none;color:var(--soft);font-size:15px;padding:10px 12px;border-radius:10px}
+nav a:hover{background:var(--lake);color:var(--ink)}
+.jump{display:none}
+@media(max-width:820px){html{scroll-padding-top:136px}nav{display:none}.jump{display:flex;gap:8px;overflow-x:auto;padding:0 max(5vw,18px) 10px;-webkit-overflow-scrolling:touch}.jump a{flex:0 0 auto;text-decoration:none;font-size:14px;font-weight:500;color:var(--greendk);background:var(--lake);border-radius:999px;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center}}
+
+.hero{background:linear-gradient(160deg,var(--greendk),var(--green));color:#fff}
+.hero h1{font-size:clamp(36px,7vw,64px);max-width:16ch}
+.hero p{font-size:18px;color:#e4f0d6;max-width:54ch;margin:18px 0 28px}
+.pill{display:inline-block;font-size:14px;color:#fdeab0;border:1px solid #7a9d52;border-radius:999px;padding:4px 12px;margin-bottom:18px}
+.hero .btn.p{background:var(--sun);color:var(--greendk)}.hero .btn.s{border-color:#fff;color:#fff}
+.hero a:focus-visible,.visit a:focus-visible{outline-color:var(--sun)}
+
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:28px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.card h3{font-size:21px;color:var(--green)}
+.card ul{margin:10px 0 0;padding-left:20px;color:var(--soft)}
+
+.pat{background:var(--lake)}
+.links{display:grid;gap:12px;max-width:640px;margin-top:24px}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-decoration:none;font-weight:600;min-height:56px}
+.links a span{color:var(--soft);font-weight:400;font-size:14px;white-space:nowrap}
+
+.visit{background:var(--greendk);color:#eef5e6}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,60px)}
+.hours{list-style:none;padding:0;margin:20px 0 0}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid #4d6b2f}
+dl{margin:20px 0 0;display:grid;gap:16px}dt{font-size:14px;color:var(--sun)}dd{margin:2px 0 0;font-size:17px;overflow-wrap:anywhere}
+.visit a{color:#fff}dd a{display:inline-block;padding:10px 0}
+@media(max-width:820px){.visit .wrap{grid-template-columns:1fr}}
+
+.book{text-align:center}
+.book p{max-width:52ch;margin:12px auto 24px;color:var(--soft)}
+.book .btns{justify-content:center}
+footer{padding:26px max(5vw,18px);font-size:14px;color:var(--soft);text-align:center}
+</style>
+</head>
+<body>
+<div class="sample" role="note">Sample redesign made by <a href="https://seersstudios.github.io">Seers Studios</a> to show an idea. This is not the official Lakeshore Dental website: visit <a href="https://www.lakeshoredentalmn.com/">lakeshoredentalmn.com</a>.</div>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Lakeshore Dental<small>MINNEAPOLIS, MN</small></a>
+    <nav aria-label="Main"><a href="#about">About</a><a href="#services">Services</a><a href="#patients">For Patients</a><a href="#visit">Hours &amp; Contact</a></nav>
+    <a class="call" href="tel:+16126018993">Call us</a>
+  </div>
+  <nav class="jump" aria-label="Jump to section"><a href="#about">About</a><a href="#services">Services</a><a href="#patients">For Patients</a><a href="#visit">Hours &amp; Contact</a></nav>
+</header>
+
+<main>
+<section class="hero band" id="top"><div class="wrap">
+  <span class="pill">Family dentistry · Minneapolis, MN</span>
+  <h1>Welcome to Lakeshore Dental</h1>
+  <p>Spend a day on the Lakeshore &amp; come home smiling. Dr. Ali treats patients of all ages.</p>
+  <div class="btns"><a class="btn p" href="https://yapiapp.io/sched/mp2/?guid={7704918C-E9A9-4A8E-8C8E-DFAACC878D1D}">Book online</a><a class="btn s" href="tel:+16126018993">Call (612) 601-8993</a></div>
+</div></section>
+
+<section class="band" id="about"><div class="wrap">
+  <h2>About us</h2>
+  <p class="lead">Lakeshore Dental’s goal is to provide high quality dental care in the most comfortable, friendly and ethical way possible to our patients.</p>
+  <p class="lead">With our convenient location in Minneapolis, MN, many of our patients come from the Nokomis and Minnehaha neighborhoods.</p>
+  <p class="lead"><a href="https://www.lakeshoredentalmn.com/meet-dr-ali">Meet Dr. Ali <span aria-hidden="true">→</span></a></p>
+</div></section>
+
+<section class="band" id="services" style="padding-top:0"><div class="wrap">
+  <h2>Services</h2>
+  <div class="cols">
+    <div class="card"><h3>Cleaning &amp; Prevention</h3><ul><li>Oral cancer screening</li><li>Teeth cleaning</li><li>Home care</li><li>Periodontal therapy</li></ul></div>
+    <div class="card"><h3>Family Dentistry</h3><ul><li>Children’s, teens’ and adults’ dentistry</li><li>Sealants</li><li>Ortho screenings</li></ul></div>
+    <div class="card"><h3>Cosmetic Dentistry</h3><ul><li>Porcelain veneers and crowns</li><li>Composite fillings</li><li>Teeth whitening, including GLO</li></ul></div>
+    <div class="card"><h3>Tooth Replacement</h3><ul><li>Implants</li><li>Bridges</li><li>Dentures</li></ul></div>
+    <div class="card"><h3>Extractions &amp; Root Canals</h3><ul><li>Extractions</li><li>Root canals</li><li>Oral surgery</li></ul></div>
+    <div class="card"><h3>Also offered</h3><ul><li>Oral appliances and teeth grinding</li><li>SureSmiles aligners</li></ul></div>
+  </div>
+  <p class="lead" style="margin-top:20px"><a href="https://www.lakeshoredentalmn.com/all-services">More about each service on the practice’s Services page <span aria-hidden="true">→</span></a></p>
+</div></section>
+
+<section class="pat band" id="patients"><div class="wrap">
+  <h2>For patients</h2>
+  <p class="lead">These buttons go to the practice’s existing pages and online booking, exactly as they are.</p>
+  <div class="links">
+    <a href="https://yapiapp.io/sched/mp2/?guid={7704918C-E9A9-4A8E-8C8E-DFAACC878D1D}">Book online <span>Booking <span aria-hidden="true">→</span></span></a>
+    <a href="https://www.lakeshoredentalmn.com/first-visit-expectations">First visit expectations <span>Page <span aria-hidden="true">→</span></span></a>
+    <a href="https://www.lakeshoredentalmn.com/financial-options">Financial options <span>Page <span aria-hidden="true">→</span></span></a>
+    <a href="https://www.lakeshoredentalmn.com/contact-us">Contact us <span>Page <span aria-hidden="true">→</span></span></a>
+  </div>
+</div></section>
+
+<section class="visit band" id="visit"><div class="wrap">
+  <div>
+    <h2>Office hours</h2>
+    <ul class="hours">
+      <li><span>Monday – Wednesday</span><span>9:00 am – 5:00 pm</span></li>
+      <li><span>Thursday</span><span>10:00 am – 7:00 pm</span></li>
+      <li><span>Friday</span><span>9:00 am – 3:00 pm</span></li>
+      <li><span>Saturday</span><span>By appointment only</span></li>
+      <li><span>Sunday</span><span>Closed</span></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Contact</h2>
+    <dl>
+      <div><dt>Address</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=4700+Cedar+Ave+S+Minneapolis+MN+55407">4700 Cedar Ave S<br>Minneapolis, MN 55407</a></dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+16126018993">(612) 601-8993</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:lakeshoredentalmn@gmail.com">lakeshoredentalmn@gmail.com</a></dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section class="book band" id="book"><div class="wrap">
+  <h2>Ready to book?</h2>
+  <p>Book through the practice’s online booking, or give the office a call.</p>
+  <div class="btns"><a class="btn p" href="https://yapiapp.io/sched/mp2/?guid={7704918C-E9A9-4A8E-8C8E-DFAACC878D1D}">Book online</a><a class="btn s" href="tel:+16126018993">Call (612) 601-8993</a></div>
+</div></section>
+</main>
+<footer>Sample redesign by Seers Studios · Practice details taken from Lakeshore Dental’s own public website · Booking and page links go to the practice’s existing pages</footer>
+</body>
+</html>

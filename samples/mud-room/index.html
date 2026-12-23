@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Mud Room sample redesign</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fdf7fb;--ink:#2a1630;--soft:#5b4862;--plum:#7a2a7e;--plumdk:#4a1650;--pink:#f6dff2;--sun:#ffd27a;--line:#ead4e6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.12;margin:0}
+a{color:inherit}a:focus-visible{outline:3px solid var(--plum);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(40px,7vw,88px) max(5vw,18px)}.wrap{max-width:1100px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:12px;font-weight:600;text-decoration:none;font-size:16px;text-align:center}
+.btn.p{background:var(--plum);color:#fff}.btn.s{border:1.5px solid var(--ink)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+h2{font-size:clamp(30px,5vw,44px)}.lead{color:var(--soft);max-width:62ch}
+.lead a{display:inline-block;padding:10px 0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.sample{background:#fbecc4;color:#2a2112;font-size:14px;padding:10px max(5vw,18px);text-align:center}.sample a{font-weight:600;display:inline-block;padding:2px 0}
+header{position:sticky;top:0;z-index:5;background:rgba(253,247,251,.97);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(5vw,18px)}
+.logo{display:inline-block;padding:4px 0;font-family:Fraunces,serif;font-size:21px;text-decoration:none;color:var(--plum);line-height:1.15}.logo small{display:block;font-family:Inter,sans-serif;font-size:12px;color:var(--soft);letter-spacing:.04em}
+.call{white-space:nowrap;text-decoration:none;font-weight:600;background:var(--plum);color:#fff;border-radius:10px;padding:12px 14px;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+nav{display:flex;gap:2px}nav a{text-decoration:none;color:var(--soft);font-size:15px;padding:10px 12px;border-radius:10px}
+nav a:hover{background:var(--pink);color:var(--ink)}
+.jump{display:none}
+@media(max-width:820px){html{scroll-padding-top:150px}nav{display:none}.jump{display:flex;gap:8px;overflow-x:auto;padding:4px max(5vw,18px) 10px;-webkit-overflow-scrolling:touch}.jump a{flex:0 0 auto;text-decoration:none;font-size:14px;font-weight:500;color:var(--plum);background:var(--pink);border-radius:999px;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center}}
+
+.hero{background:linear-gradient(160deg,var(--plumdk),var(--plum));color:#fff}
+.hero h1{font-size:clamp(36px,7vw,64px);max-width:16ch}
+.hero p{font-size:18px;color:#f6e6f5;max-width:54ch;margin:18px 0 28px}
+.pill{display:inline-block;font-size:14px;color:#ffe9b8;border:1px solid #b77bb9;border-radius:999px;padding:4px 12px;margin-bottom:18px}
+.hero .btn.p{background:var(--sun);color:var(--plumdk)}.hero .btn.s{border-color:#fff;color:#fff}
+.hero a:focus-visible,.visit a:focus-visible{outline-color:var(--sun)}
+
+.moved{background:var(--pink)}
+.moved .wrap{display:flex;flex-direction:column;gap:6px}
+.moved h2{font-size:clamp(24px,4vw,32px);color:var(--plumdk)}
+
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:28px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column}
+.card h3{font-size:21px;color:var(--plum)}
+.card p{margin:8px 0 0;color:var(--soft);flex:1}
+.card a{display:inline-block;margin-top:10px;padding:8px 0;font-weight:600;color:var(--plum)}
+
+.visit{background:var(--plumdk);color:#f6e9f5}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,60px)}
+.visit p{margin:12px 0 0}
+dl{margin:20px 0 0;display:grid;gap:16px}dt{font-size:14px;color:var(--sun)}dd{margin:2px 0 0;font-size:17px;overflow-wrap:anywhere}
+.visit a{color:#fff}dd a,.visit p a{display:inline-block;padding:10px 0}
+@media(max-width:820px){.visit .wrap{grid-template-columns:1fr}}
+
+.cta{text-align:center}
+.cta p{max-width:52ch;margin:12px auto 24px;color:var(--soft)}
+.cta .btns{justify-content:center}
+footer{padding:26px max(5vw,18px);font-size:14px;color:var(--soft);text-align:center}
+</style>
+</head>
+<body>
+<div class="sample" role="note">Sample redesign made by <a href="https://seersstudios.github.io">Seers Studios</a> to show an idea. This is not the official Mud Room website: visit <a href="http://www.mudroomstudio.com/">mudroomstudio.com</a>.</div>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">The Mud Room<small>PAINT-YOUR-OWN POTTERY · COLUMBIA, MO</small></a>
+    <nav aria-label="Main"><a href="#offer">What we offer</a><a href="#groups">Groups &amp; parties</a><a href="#visit">Visit</a></nav>
+    <a class="call" href="tel:+15734411683">Call us</a>
+  </div>
+  <nav class="jump" aria-label="Jump to section"><a href="#offer">What we offer</a><a href="#groups">Groups</a><a href="#visit">Visit</a></nav>
+</header>
+
+<main>
+<section class="hero band" id="top"><div class="wrap">
+  <span class="pill">A contemporary ceramics studio · Columbia, MO</span>
+  <h1>A Paint-Your-Own Pottery Studio</h1>
+  <p>No reservation needed! Just walk in, choose pottery to decorate with glaze, listen to or read instructions, and have fun. Walk-in pottery painting starts at $14 with tax and firing included.</p>
+  <div class="btns"><a class="btn p" href="#visit">Find the studio</a><a class="btn s" href="tel:+15734411683">Call (573) 441-1683</a></div>
+</div></section>
+
+<section class="moved band" id="moved" style="padding-top:28px;padding-bottom:28px"><div class="wrap">
+  <h2>We’ve moved</h2>
+  <p class="lead" style="margin:0">In August 2025 we moved to 212 Green Meadows Road, Suite 7, next to the Zspa near Flyover. We have one location.</p>
+</div></section>
+
+<section class="band" id="offer"><div class="wrap">
+  <h2>What we offer</h2>
+  <div class="cols">
+    <div class="card"><h3>Walk-in painting</h3><p>Walk in any time during open hours with any size group. We have countless decorating tools and examples to help you, written instructions, and step-by-step typed guided projects.</p></div>
+    <div class="card"><h3>Take-home kits</h3><p>Buy a bisque pottery piece and glaze colors for $1 each, then take it home and paint at your leisure. A great gift or a fun family night activity.</p></div>
+    <div class="card"><h3>Classes</h3><p>Glaze and clay working classes by appointment, for novices, kids, serious artists and specific projects.</p><a href="http://www.mudroomstudio.com/classes.php">Classes page <span aria-hidden="true">→</span></a></div>
+    <div class="card"><h3>Custom gifts</h3><p>Custom and special-order pottery.</p><a href="http://www.mudroomstudio.com/gifts.php">Custom gifts page <span aria-hidden="true">→</span></a></div>
+    <div class="card"><h3>Gift cards</h3><p>Purchase a gift card by emailing mudroomstudio@gmail.com. We will send you a payment link and confirmation about how to redeem the gift card.</p><a href="mailto:mudroomstudio@gmail.com?subject=Gift%20card">Email about a gift card <span aria-hidden="true">→</span></a></div>
+    <div class="card"><h3>Fundraising &amp; mobile studio</h3><p>Mobile studio visits and large group events for fundraisers.</p><a href="http://www.mudroomstudio.com/fundmobile.php">Fundraising page <span aria-hidden="true">→</span></a></div>
+  </div>
+  <p class="lead" style="margin-top:20px"><a href="http://www.mudroomstudio.com/specials.php">See current specials <span aria-hidden="true">→</span></a></p>
+</div></section>
+
+<section class="band" id="groups" style="padding-top:0"><div class="wrap">
+  <h2>Groups &amp; birthday parties</h2>
+  <p class="lead">Walk-ins are welcome with any size group during open hours. For a group or special day outside walk-in hours, email the studio to schedule an appointment, ideally a week ahead.</p>
+  <div class="btns" style="margin-top:20px"><a class="btn p" href="mailto:mudroomstudio@gmail.com?subject=Group%20or%20party">Email to book a group</a><a class="btn s" href="http://www.mudroomstudio.com/groupsparties.php">Groups &amp; parties page</a></div>
+</div></section>
+
+<section class="visit band" id="visit"><div class="wrap">
+  <div>
+    <h2>Hours</h2>
+    <p>Walk-ins welcome anytime during open hours. Holiday hours are in place from 22 December to 5 January, and the studio is closed on Christmas Day.</p>
+    <p><a href="http://www.mudroomstudio.com/">See this week’s hours on the current website <span aria-hidden="true">→</span></a></p>
+    <p>If you are coming in for a pick-up within an hour before close on a weekday, please call first.</p>
+  </div>
+  <div>
+    <h2>Visit</h2>
+    <dl>
+      <div><dt>Address</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=212+Green+Meadows+Rd+Suite+7+Columbia+MO">212 Green Meadows Road, Suite 7<br>Columbia, MO</a></dd></div>
+      <div><dt>Call</dt><dd><a href="tel:+15734411683">(573) 441-1683</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:mudroomstudio@gmail.com">mudroomstudio@gmail.com</a></dd></div>
+      <div><dt>Follow</dt><dd><a href="https://www.facebook.com/pages/The-Mud-Room/329629907141771">The Mud Room on Facebook</a></dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section class="cta band"><div class="wrap">
+  <h2>Come in and get creative</h2>
+  <p>Walk-ins welcome anytime! So feel free to come in and get creative.</p>
+  <div class="btns"><a class="btn p" href="tel:+15734411683">Call (573) 441-1683</a><a class="btn s" href="mailto:mudroomstudio@gmail.com">Email the studio</a></div>
+</div></section>
+</main>
+<footer>Sample redesign by Seers Studios · Details taken from The Mud Room’s own public website, where all information is subject to change · Page links go to The Mud Room’s existing website</footer>
+</body>
+</html>

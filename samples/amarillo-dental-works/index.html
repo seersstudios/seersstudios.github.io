@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Amarillo Dental Works sample redesign</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f7fb;--ink:#14213d;--soft:#46536b;--navy:#13306f;--navydk:#0b1f4d;--lime:#c4e86b;--sky:#e4ebf7;--line:#d5deec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Oswald,"Arial Narrow",Arial,sans-serif;font-weight:600;line-height:1.12;margin:0;letter-spacing:.01em}
+a{color:inherit}a:focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(40px,7vw,88px) max(5vw,18px)}.wrap{max-width:1100px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:12px;font-weight:600;text-decoration:none;font-size:16px;text-align:center}
+.btn.p{background:var(--navy);color:#fff}.btn.s{border:1.5px solid var(--ink)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+h2{font-size:clamp(30px,5vw,44px);color:var(--navy)}.lead{color:var(--soft);max-width:62ch}
+.lead a{display:inline-block;padding:10px 0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.sample{background:#fbecc4;color:#2a2112;font-size:14px;padding:10px max(5vw,18px);text-align:center}.sample a{font-weight:600;display:inline-block;padding:2px 0}
+header{position:sticky;top:0;z-index:5;background:rgba(245,247,251,.97);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(5vw,18px)}
+.logo{display:inline-block;padding:4px 0;font-family:Oswald,Arial,sans-serif;font-weight:600;font-size:21px;text-decoration:none;color:var(--navy);line-height:1.15;text-transform:uppercase}.logo small{display:block;font-family:Inter,sans-serif;font-weight:500;font-size:12px;color:var(--soft);letter-spacing:.04em;text-transform:none}
+.call{white-space:nowrap;text-decoration:none;font-weight:600;background:var(--navy);color:#fff;border-radius:10px;padding:12px 14px;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+nav{display:flex;gap:2px}nav a{text-decoration:none;color:var(--soft);font-size:15px;padding:10px 12px;border-radius:10px}
+nav a:hover{background:var(--sky);color:var(--ink)}
+.jump{display:none}
+@media(max-width:820px){html{scroll-padding-top:136px}nav{display:none}.jump{display:flex;gap:8px;overflow-x:auto;padding:4px max(5vw,18px) 10px;-webkit-overflow-scrolling:touch}.jump a{flex:0 0 auto;text-decoration:none;font-size:14px;font-weight:500;color:var(--navydk);background:var(--sky);border-radius:999px;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center}}
+
+.hero{background:linear-gradient(160deg,var(--navydk),var(--navy));color:#fff}
+.hero h1{font-size:clamp(26px,8.4vw,64px);overflow-wrap:break-word;max-width:16ch}
+.hero p{font-size:18px;color:#dfe7f6;max-width:54ch;margin:18px 0 28px}
+.pill{display:inline-block;font-size:14px;font-weight:600;color:var(--navydk);background:var(--lime);border-radius:999px;padding:5px 14px;margin-bottom:18px;letter-spacing:.03em}
+.hero .btn.p{background:var(--lime);color:var(--navydk)}.hero .btn.s{border-color:#fff;color:#fff}
+.hero a:focus-visible,.visit a:focus-visible{outline-color:var(--lime)}
+
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:16px;margin-top:28px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.card h3{font-size:22px;color:var(--navy)}
+.card p{margin:8px 0 0;color:var(--soft)}
+.docs{display:grid;gap:12px;max-width:640px;margin-top:24px}
+
+.pat{background:var(--sky)}
+.links{display:grid;gap:12px;max-width:640px;margin-top:24px}
+.links a,.docs a{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-decoration:none;font-weight:600;min-height:56px}
+.links a span,.docs a span{color:var(--soft);font-weight:400;font-size:14px;white-space:nowrap;flex-shrink:0}
+
+.visit{background:var(--navydk);color:#eef2fa}
+.visit h2{color:#fff}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,60px)}
+.hours{list-style:none;padding:0;margin:20px 0 0}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid #2f4579}
+dl{margin:20px 0 0;display:grid;gap:16px}dt{font-size:14px;color:var(--lime)}dd{margin:2px 0 0;font-size:17px;overflow-wrap:anywhere}
+.visit a{color:#fff}dd a{display:inline-block;padding:10px 0}
+@media(max-width:820px){.visit .wrap{grid-template-columns:1fr}}
+
+.book{text-align:center}
+.book p{max-width:52ch;margin:12px auto 24px;color:var(--soft)}
+.book .btns{justify-content:center}
+footer{padding:26px max(5vw,18px);font-size:14px;color:var(--soft);text-align:center}
+@media(max-width:360px){.jump{gap:6px}.jump a{padding:10px 11px;font-size:13.5px}}
+</style>
+</head>
+<body>
+<div class="sample" role="note">Sample redesign made by <a href="https://seersstudios.github.io">Seers Studios</a> to show an idea. This is not the official Amarillo Dental Works website: visit <a href="https://www.amarillodentalworks.com/">amarillodentalworks.com</a>.</div>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Amarillo Dental Works<small>Amarillo, Texas</small></a>
+    <nav aria-label="Main"><a href="#about">About</a><a href="#doctors">Our Doctors</a><a href="#patients">For Patients</a><a href="#visit">Hours &amp; Contact</a></nav>
+    <a class="call" href="tel:+18063528381">Call us</a>
+  </div>
+  <nav class="jump" aria-label="Jump to section"><a href="#about">About</a><a href="#doctors">Doctors</a><a href="#patients">Patients</a><a href="#visit">Contact</a></nav>
+</header>
+
+<main>
+<section class="hero band" id="top"><div class="wrap">
+  <span class="pill">NOW ACCEPTING NEW PATIENTS</span>
+  <h1>Comprehensive, quality dental care</h1>
+  <p>General, cosmetic, preventative, and restorative dentistry for kids and adults of all ages in Amarillo, Texas.</p>
+  <div class="btns"><a class="btn p" href="tel:+18063528381">Call (806) 352-8381</a><a class="btn s" href="https://www.amarillodentalworks.com/online-forms">Patient forms</a></div>
+</div></section>
+
+<section class="band" id="about"><div class="wrap">
+  <h2>About ADW</h2>
+  <p class="lead">At Amarillo Dental Works, we believe you deserve friendly, comprehensive, and quality dental care.</p>
+  <p class="lead">We are pleased to provide general, cosmetic, preventative, and restorative dentistry to kids and adults of all ages.</p>
+  <div class="cols">
+    <div class="card"><h3>General</h3></div>
+    <div class="card"><h3>Cosmetic</h3></div>
+    <div class="card"><h3>Preventative</h3></div>
+    <div class="card"><h3>Restorative</h3></div>
+  </div>
+</div></section>
+
+<section class="band" id="doctors" style="padding-top:0"><div class="wrap">
+  <h2>Meet our doctors</h2>
+  <div class="docs">
+    <a href="https://www.amarillodentalworks.com/mandie-boothe-ollinger">Mandie Boothe-Ollinger, DDS <span>Profile <span aria-hidden="true">→</span></span></a>
+    <a href="https://www.amarillodentalworks.com/courtney-carthel">Courtney Carthel, DDS <span>Profile <span aria-hidden="true">→</span></span></a>
+  </div>
+</div></section>
+
+<section class="pat band" id="patients"><div class="wrap">
+  <h2>For patients</h2>
+  <p class="lead">Print each form, fill it in, and bring the ones that apply to your appointment. These buttons go to the practice’s existing forms and pages, exactly as they are.</p>
+  <div class="links">
+    <a href="https://www.amarillodentalworks.com/online-forms">Patient forms <span>Page <span aria-hidden="true">→</span></span></a>
+    <a href="https://www.amarillodentalworks.com/_files/ugd/fc3c0b_136752b7d80340a0934d1b1a52462615.pdf">New Patient Information <span>PDF <span aria-hidden="true">→</span></span></a>
+    <a href="https://www.amarillodentalworks.com/_files/ugd/fc3c0b_a467a79a87244a8c8739abebd2d08c20.pdf">Health History <span>PDF <span aria-hidden="true">→</span></span></a>
+    <a href="https://www.amarillodentalworks.com/_files/ugd/fc3c0b_ea676bc27fb2491ca11632daf886b7d8.pdf">Dental Insurance <span>PDF <span aria-hidden="true">→</span></span></a>
+    <a href="https://www.amarillodentalworks.com/cherry-financing">Cherry Financing: Pay Over Time <span>Page <span aria-hidden="true">→</span></span></a>
+  </div>
+</div></section>
+
+<section class="visit band" id="visit"><div class="wrap">
+  <div>
+    <h2>Office hours</h2>
+    <ul class="hours">
+      <li><span>Monday &amp; Tuesday</span><span>8:20 am – 5:00 pm</span></li>
+      <li><span>Wednesday &amp; Thursday</span><span>7:00 am – 3:00 pm</span></li>
+      <li><span>Friday</span><span>Closed</span></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Contact</h2>
+    <dl>
+      <div><dt>Address</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=7473+Pennsylvania+Drive+Suite+100+Amarillo+TX+79119">7473 Pennsylvania Drive, Suite 100<br>Amarillo, Texas 79119</a></dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+18063528381">(806) 352-8381</a></dd></div>
+      <div><dt>Fax</dt><dd>(806) 352-4429</dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:amarillodentalworks@gmail.com">amarillodentalworks@gmail.com</a></dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section class="book band" id="book"><div class="wrap">
+  <h2>Ready to schedule?</h2>
+  <p>Give the office a call, and print your patient forms before your first visit.</p>
+  <div class="btns"><a class="btn p" href="tel:+18063528381">Call (806) 352-8381</a><a class="btn s" href="https://www.amarillodentalworks.com/online-forms">Patient forms</a></div>
+</div></section>
+</main>
+<footer>Sample redesign by Seers Studios · Practice details taken from Amarillo Dental Works’ own public website · Form and page links go to the practice’s existing pages</footer>
+</body>
+</html>

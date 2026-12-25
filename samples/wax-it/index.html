@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Wax It sample redesign</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff8fa;--ink:#24161c;--soft:#5d4650;--pink:#c2185b;--pinkdk:#7d0f3b;--blush:#fbe1ea;--line:#f0d3de;--gold:#ffd6e4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:"Archivo Black",Impact,system-ui,sans-serif;font-weight:400;line-height:1.1;margin:0;letter-spacing:.01em}
+a{color:inherit}a:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(40px,7vw,88px) max(5vw,18px)}.wrap{max-width:1100px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;font-size:16px;text-align:center}
+.btn.p{background:var(--pink);color:#fff}.btn.s{border:1.5px solid var(--ink)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+h2{font-size:clamp(28px,5vw,42px);color:var(--pinkdk)}.lead{color:var(--soft);max-width:62ch}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.sample{background:#fbecc4;color:#2a2112;font-size:14px;padding:10px max(5vw,18px);text-align:center}.sample a{font-weight:600;display:inline-block;padding:11px 4px;margin:-9px 0;min-height:44px}
+.walk{background:var(--ink);color:#fff;text-align:center;font-size:14px;font-weight:600;letter-spacing:.08em;padding:8px max(5vw,18px)}
+header{position:sticky;top:0;z-index:5;background:rgba(255,248,250,.97);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(5vw,18px)}
+.logo{display:inline-block;padding:4px 0;font-family:"Archivo Black",Impact,sans-serif;font-size:24px;text-decoration:none;color:var(--pink);line-height:1.1}.logo small{display:block;font-family:Inter,sans-serif;font-size:12px;color:var(--soft);letter-spacing:.04em}
+nav{display:flex;gap:2px}nav a{text-decoration:none;color:var(--soft);font-size:15px;padding:10px 12px;border-radius:10px}
+nav a:hover{background:var(--blush);color:var(--ink)}
+.call{white-space:nowrap;text-decoration:none;font-weight:600;background:var(--pink);color:#fff;border-radius:10px;padding:12px 14px;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.jump{display:none}
+@media(max-width:820px){html{scroll-padding-top:170px}nav.main{display:none}.jump{display:flex;gap:8px;overflow-x:auto;padding:4px max(5vw,18px) 10px;-webkit-overflow-scrolling:touch}.jump a{flex:0 0 auto;text-decoration:none;font-size:14px;font-weight:500;color:var(--pinkdk);background:var(--blush);border-radius:999px;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center}}
+
+.hero{background:linear-gradient(160deg,var(--pinkdk),var(--pink));color:#fff}
+.hero h1{font-size:clamp(38px,8vw,72px);max-width:14ch}
+.hero p{font-size:18px;color:#ffe6ef;max-width:54ch;margin:18px 0 28px}
+.pill{display:inline-block;font-size:14px;color:#fff;border:1px solid #f39bbd;border-radius:999px;padding:4px 12px;margin-bottom:18px}
+.hero .btn.p{background:#fff;color:var(--pinkdk)}.hero .btn.s{border-color:#fff;color:#fff}
+.hero a:focus-visible,.dark a:focus-visible{outline-color:#fff}
+
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:28px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column}
+.card h3{font-size:20px;color:var(--pink)}
+.card p{margin:8px 0 0;color:var(--soft);flex:1}
+.card a{display:inline-block;margin-top:10px;padding:10px 0;min-height:44px;font-weight:600;color:var(--pinkdk)}
+.tags{list-style:none;padding:0;margin:12px 0 0;display:flex;flex-wrap:wrap;gap:6px}
+.tags li{background:var(--blush);color:var(--pinkdk);border-radius:999px;padding:4px 10px;font-size:14px}
+
+.dark{background:var(--ink);color:#f7e9ee}
+.dark h2{color:var(--gold)}
+.locs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px;margin-top:24px}
+.loc{border:1px solid #4a3540;border-radius:16px;padding:20px 22px}
+.loc h3{font-size:22px;color:#fff}
+.loc p{margin:8px 0 0}
+.loc a{color:#fff;display:inline-block;padding:10px 0;min-height:44px}
+.hours{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:28px}
+.hours h3{font-size:18px;color:var(--pink)}
+.hours p{margin:6px 0 0}
+
+.cta{text-align:center}
+.cta p{max-width:52ch;margin:12px auto 24px;color:var(--soft)}
+.cta .btns{justify-content:center}
+footer{padding:26px max(5vw,18px);font-size:14px;color:var(--soft);text-align:center}
+footer a{display:inline-block;padding:8px 4px}
+</style>
+</head>
+<body>
+<div class="sample" role="note">Sample redesign made by <a href="https://seersstudios.github.io">Seers Studios</a> to show an idea. This is not the official Wax It website: visit <a href="https://www.doyouwaxit.com/">doyouwaxit.com</a>.</div>
+<div class="walk">ALL WALK-INS. ALL THE TIME.</div>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">wax it!<small>GRAND JUNCTION · GLENWOOD SPRINGS</small></a>
+    <nav class="main" aria-label="Main"><a href="#services">Services</a><a href="#shop">Shop</a><a href="#locations">Locations</a><a href="#hours">Hours</a></nav>
+    <a class="call" href="#locations">Call us</a>
+  </div>
+  <nav class="jump" aria-label="Jump to section"><a href="#services">Services</a><a href="#shop">Shop</a><a href="#locations">Locations</a><a href="#hours">Hours</a></nav>
+</header>
+
+<main>
+<section class="hero band" id="top"><div class="wrap">
+  <span class="pill">Grand Junction’s first exclusive waxing salon · since 2007</span>
+  <h1>Life’s too short for stubble.</h1>
+  <p>Let our trained professionals help you stay silky smooth. No appointment necessary: all walk-ins, all the time.</p>
+  <div class="btns"><a class="btn p" href="#locations">Find a salon</a><a class="btn s" href="#services">View services</a></div>
+</div></section>
+
+<section class="band" id="services"><div class="wrap">
+  <h2>Our services</h2>
+  <p class="lead">Our professional staff is dedicated to your comfort and relaxation with a total focus on your waxing needs.</p>
+  <div class="cols">
+    <div class="card"><h3>Facial waxing</h3>
+      <ul class="tags"><li>Eyebrows</li><li>Lip</li><li>Chin</li><li>Cheeks</li><li>Full Face</li><li>Side Burns</li><li>Tweezing (eyebrows only)</li><li>Ears</li><li>Nose</li><li>Neck</li></ul></div>
+    <div class="card"><h3>Body waxing</h3>
+      <ul class="tags"><li>Chest</li><li>Back</li><li>Lower Back</li><li>Underarms</li><li>Half Arm</li><li>Full Arm</li><li>Half Leg</li><li>Full Leg</li><li>Bikini</li><li>Brazilian</li><li>French</li><li>Fingers &amp; Toes</li><li>Tummy Trail</li></ul>
+      <p style="margin-top:12px">Cabo and Half Cabo are on the Glenwood Springs menu.</p></div>
+    <div class="card"><h3>Custom airbrush tan</h3><p>Keep your great summer color going all year long.</p>
+      <ul class="tags"><li>Full Body</li><li>1/2 Tan (chest &amp; face or legs)</li></ul>
+      <p style="margin-top:12px">On the Grand Junction menu.</p></div>
+  </div>
+  <div class="btns" style="margin-top:24px"><a class="btn p" href="https://www.doyouwaxit.com/grandjunction-services">Grand Junction menu &amp; prices</a><a class="btn s" href="https://www.doyouwaxit.com/glenwoodsprings-services">Glenwood Springs menu &amp; prices</a></div>
+</div></section>
+
+<section class="band" id="shop" style="padding-top:0"><div class="wrap">
+  <h2>The shop</h2>
+  <p class="lead">We have the right products for your luscious skin: accessories, handbags, sunglasses, tees and body care products for before and after waxing.</p>
+  <div class="btns" style="margin-top:20px"><a class="btn s" href="https://www.doyouwaxit.com/shop">See the shop page</a></div>
+</div></section>
+
+<section class="dark band" id="locations"><div class="wrap">
+  <h2>Two locations</h2>
+  <div class="locs">
+    <div class="loc"><h3>Grand Junction</h3>
+      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Wax+It+Salon+2454+Highway+6+%26+50+%23114+Grand+Junction+CO+81505">2454 Highway 6 &amp; 50, #114<br>Grand Junction, CO 81505</a></p>
+      <p><a href="tel:+19702438440">970-243-8440</a></p></div>
+    <div class="loc"><h3>Glenwood Springs</h3>
+      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Wax+It+Salon+20+Market+St+Suite+E+Glenwood+Springs+CO+81601">20 Market St. Suite E<br>Glenwood Springs, CO 81601</a></p>
+      <p><a href="tel:+19709459080">970-945-9080</a></p></div>
+  </div>
+  <p style="margin-top:20px">Email: <a href="mailto:info@doyouwaxit.com" style="color:#fff;display:inline-block;padding:10px 0">info@doyouwaxit.com</a></p>
+</div></section>
+
+<section class="band" id="hours"><div class="wrap">
+  <h2>Hours</h2>
+  <div class="hours">
+    <div><h3>Winter (Nov. 1 – Jan. 31)</h3><p>Mon – Fri: 10am – 6pm<br>Saturday: 10am – 5pm<br>Sunday: closed</p></div>
+    <div><h3>Spring / Summer</h3><p>Mon – Fri: 10am – 7pm<br>Saturday: 10am – 5pm<br>Sunday: closed</p></div>
+  </div>
+</div></section>
+
+<section class="cta band" style="background:var(--blush)"><div class="wrap">
+  <h2>All walk-ins! All the time!</h2>
+  <p>No appointment necessary.</p>
+  <div class="btns"><a class="btn p" href="tel:+19702438440">Call Grand Junction</a><a class="btn p" href="tel:+19709459080">Call Glenwood Springs</a></div>
+  <p style="margin-top:20px"><a href="https://www.facebook.com/WaxItSalon/" style="display:inline-block;padding:10px 6px">Facebook (Grand Junction)</a> · <a href="https://www.facebook.com/waxitsalonglenwoodsprings/" style="display:inline-block;padding:10px 6px">Facebook (Glenwood Springs)</a> · <a href="https://www.instagram.com/waxitsalon/" style="display:inline-block;padding:10px 6px">Instagram</a> · <a href="https://www.pinterest.com/waxitsalon/" style="display:inline-block;padding:10px 6px">Pinterest</a></p>
+</div></section>
+</main>
+<footer>Sample redesign by Seers Studios · Details taken from Wax It’s own public website, where all information is subject to change · Menu and shop links go to Wax It’s existing website</footer>
+</body>
+</html>

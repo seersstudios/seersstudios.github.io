@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
 <title>254 Craft Mall sample redesign</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -37,7 +38,7 @@ nav a:hover{background:var(--lav);color:var(--ink)}
 .hero h1{font-size:clamp(28px,8.4vw,60px);overflow-wrap:break-word;max-width:18ch}
 .hero p{font-size:18px;color:#e6e5f7;max-width:54ch;margin:18px 0 28px}
 .hero .btn.p{background:var(--sun);color:#2a1f05}.hero .btn.s{border-color:#fff;color:#fff}
-.hero a:focus-visible,.visit a:focus-visible{outline-color:var(--sun)}
+.hero a:focus-visible{outline-color:#fff}.visit a:focus-visible{outline-color:var(--sun)}
 
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:28px}
 .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
@@ -67,14 +68,14 @@ footer{padding:26px max(5vw,18px);font-size:14px;color:var(--soft);text-align:ce
 </style>
 </head>
 <body>
-<div class="sample" role="note">Sample redesign made by <a href="https://seersstudios.github.io">Seers Studios</a> to show an idea. This is not the official 254 Craft Mall website: visit <a href="https://www.254craftmall.com/">254craftmall.com</a>.</div>
+<div class="sample" role="note">Sample redesign made by <a href="https://seersstudios.github.io">Seers Studios</a> to show an idea. This is not the official 254 Craft Mall website: visit <span style="white-space:nowrap"><a href="https://www.254craftmall.com/">254craftmall.com</a>.</span></div>
 <header>
   <div class="wrap">
     <a class="logo" href="#top">254 CRAFT MALL<small>Waco, Texas</small></a>
     <nav aria-label="Main"><a href="#shop">What you’ll find</a><a href="#about">About</a><a href="#join">Vendors</a><a href="#visit">Hours &amp; Contact</a></nav>
     <a class="call" href="tel:+12542948880">Call us</a>
   </div>
-  <nav class="jump" aria-label="Jump to section"><a href="#shop">Shop</a><a href="#about">About</a><a href="#join">Vendors</a><a href="#visit">Visit</a></nav>
+  <nav class="jump" aria-label="Jump to section"><a href="#shop">Browse</a><a href="#about">About</a><a href="#join">Vendors</a><a href="#visit">Visit</a></nav>
 </header>
 
 <main>
@@ -89,25 +90,25 @@ footer{padding:26px max(5vw,18px);font-size:14px;color:var(--soft);text-align:ce
   <h2>What you’ll find</h2>
   <div class="cols">
     <div class="card"><h3>Locally Handcrafted Treasures</h3><p>Items made by Central Texas artisans, from jewelry to custom furniture.</p></div>
-    <div class="card"><h3>Vintage Finds</h3><p>One-of-a-kind antiques and vintage pieces, from retro decor to collectibles.</p></div>
-    <div class="card"><h3>Gifts for Every Occasion</h3><p>A wide range of gifts for many tastes and celebrations.</p></div>
+    <div class="card"><h3>Vintage Finds</h3><p>Antiques and vintage pieces from our vendors.</p></div>
+    <div class="card"><h3>Gifts for Every Occasion</h3></div>
     <div class="card"><h3>Home Decor Inspiration</h3><p>Decor in styles from rustic to modern.</p></div>
   </div>
 </div></section>
 
 <section class="band" id="about" style="padding-top:0"><div class="wrap">
   <h2>About us</h2>
-  <p class="lead">About 14,000 square feet and over 300 booths, with a Young Crafters section showcasing young talent and a back room with furniture, art and lamps.</p>
+  <p class="lead">About 14,000 square feet and over 300 booths, with a Young Crafters section (ages 7 to 14) and a back room with furniture, art and lamps.</p>
   <ul class="facts" aria-label="At a glance"><li>300+ vendor booths</li><li>About 14,000 sq ft</li><li>Young Crafters section</li></ul>
 </div></section>
 
 <section class="join band" id="join"><div class="wrap">
   <h2>Sell with us</h2>
   <div class="cols">
-    <div class="card"><h3>Become a vendor</h3><p>Just send an email and tell us what you make or plan to sell.</p></div>
-    <div class="card"><h3>Young Crafters Program</h3><p>For young crafters ages 7 to 14 from across Central Texas. Get in touch for details.</p></div>
+    <div class="card"><h3>Become a vendor</h3><p>Just send us a message through our website saying what you make or plan to sell.</p></div>
+    <div class="card"><h3>Young Crafters Program</h3><p>A Young Crafters section for crafters ages 7 to 14 from across Central Texas.</p></div>
   </div>
-  <div class="btns"><a class="btn p" href="mailto:254CraftMallinfo@gmail.com">Email 254 Craft Mall</a><a class="btn s" href="https://www.254craftmall.com/#contact">Contact form</a></div>
+  <div class="btns"><a class="btn p" href="https://www.254craftmall.com/#contact">Contact form</a><a class="btn s" href="mailto:254CraftMallinfo@gmail.com">Email 254 Craft Mall</a></div>
 </div></section>
 
 <section class="visit band" id="visit"><div class="wrap">

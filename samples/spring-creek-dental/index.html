@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
+<title>Spring Creek Dental sample redesign</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8faf3;--ink:#1e2a14;--soft:#4b5a3f;--acc:#5c7a1f;--accdk:#3c5212;--tint:#eef3e1;--line:#dbe5c6;--pill:#d9ec9c;--pillink:#25330b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Nunito,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-weight:800;line-height:1.15;margin:0}
+a{color:inherit}a:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(40px,7vw,88px) max(5vw,18px)}.wrap{max-width:1100px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px;text-align:center}
+.btn.p{background:var(--acc);color:#fff}.btn.s{border:2px solid var(--ink)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+h2{font-size:clamp(28px,5vw,42px);color:var(--accdk)}.lead{color:var(--soft);max-width:62ch}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.sample{background:#fbecc4;color:#2a2112;font-size:14px;padding:6px max(5vw,18px);text-align:center}.sample a{font-weight:700;display:inline-flex;align-items:center;min-height:44px;padding:0 2px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(5vw,18px)}
+.logo{display:inline-block;min-height:44px;padding:4px 0;font-weight:800;font-size:21px;text-decoration:none;color:var(--accdk);line-height:1.15}.logo small{display:block;font-weight:600;font-size:12.5px;color:var(--soft)}
+.call{flex-shrink:0;white-space:nowrap;text-decoration:none;font-weight:700;background:var(--acc);color:#fff;border-radius:10px;padding:12px 14px;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+nav{display:flex;gap:2px}nav a{text-decoration:none;color:var(--soft);font-size:15px;font-weight:600;padding:10px 12px;border-radius:10px}
+nav a:hover{background:var(--tint);color:var(--ink)}
+.jump{display:none}
+@media(max-width:820px){html{scroll-padding-top:164px}nav{display:none}.jump{display:flex;gap:8px;overflow-x:auto;padding:4px max(5vw,18px) 10px;-webkit-overflow-scrolling:touch}.jump a{flex:0 0 auto;text-decoration:none;font-size:14px;font-weight:700;color:var(--accdk);background:var(--tint);border-radius:999px;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center}}
+.hero{background:linear-gradient(160deg,var(--accdk),var(--acc));color:#fff}
+.hero .kicker{font-weight:700;color:var(--pill);margin:0 0 10px}
+.hero h1{font-size:clamp(28px,8.4vw,60px);overflow-wrap:break-word;max-width:18ch}
+.hero p{font-size:18px;color:#f3f3f3;max-width:54ch;margin:18px 0 28px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
+.pills li{font-size:14px;font-weight:700;color:var(--pillink);background:var(--pill);border-radius:999px;padding:5px 14px}
+.hero .btn.p{background:var(--pill);color:var(--pillink)}.hero .btn.s{border-color:#fff;color:#fff}
+.hero a:focus-visible,.visit a:focus-visible{outline-color:#fff}
+.grp{margin-top:30px}.grp h3{font-size:22px;color:var(--accdk);margin-bottom:12px}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;max-width:900px}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;font-weight:700;min-height:56px}
+.links a span{color:var(--soft);font-weight:600;font-size:14px;white-space:nowrap;flex-shrink:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:26px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}.card h3{font-size:20px;color:var(--accdk);margin-bottom:8px}
+.card ul{margin:0;padding-left:20px;color:var(--soft)}.card li{margin:4px 0}
+.pat{background:var(--tint)}
+.pat .links{grid-template-columns:1fr;max-width:640px;margin-top:22px}
+.note{color:var(--soft);font-size:15px;max-width:62ch;margin-top:18px}
+.visit{background:var(--accdk);color:#f4f4f4}.visit h2{color:#fff}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,60px)}
+.hours{list-style:none;padding:0;margin:20px 0 0}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.22)}
+dl{margin:20px 0 0;display:grid;gap:16px}dt{font-size:14px;font-weight:700;color:var(--pill)}dd{margin:2px 0 0;font-size:17px;overflow-wrap:anywhere}
+.visit a{color:#fff}dd a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:820px){.visit .wrap{grid-template-columns:1fr}}
+.book{text-align:center}.book p{max-width:52ch;margin:12px auto 24px;color:var(--soft)}.book .btns{justify-content:center}
+footer{padding:26px max(5vw,18px);font-size:14px;color:var(--soft);text-align:center}
+@media(max-width:360px){.jump{gap:6px;padding-left:12px;padding-right:12px}.jump a{padding:10px 10px;font-size:13px}.call{padding:12px 10px}.logo{font-size:18px}}
+</style>
+</head>
+<body>
+<div class="sample" role="note">Sample redesign made by <a href="https://seersstudios.github.io">Seers Studios</a> to show an idea. This is not the official Spring Creek Dental website: visit <span style="white-space:nowrap"><a href="https://www.mydentistfortcollins.com/">mydentistfortcollins.com</a>.</span></div>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Spring Creek Dental<small>Drs. Kaines &amp; Cosper · Fort Collins, CO</small></a>
+    <nav aria-label="Main"><a href="#about">Our Practice</a><a href="#services">Services</a><a href="#patients">For Patients</a><a href="#visit">Hours &amp; Contact</a></nav>
+    <a class="call" href="tel:+19704828883">Call us</a>
+  </div>
+  <nav class="jump" aria-label="Jump to section"><a href="#about">Practice</a><a href="#services">Services</a><a href="#patients">Patients</a><a href="#visit">Contact</a></nav>
+</header>
+<main>
+<section class="hero band" id="top"><div class="wrap">
+  <p class="kicker">Doctor-owned &amp; locally operated since 1977</p>
+  <h1>Your dentists in Fort Collins</h1>
+  <p>General &amp; cosmetic dental care that feels like family.</p>
+  <ul class="pills" aria-label="At a glance"><li>Accepting new patients</li><li>Doctor-owned</li><li>Since 1977</li></ul>
+  <div class="btns"><a class="btn p" href="https://schedule.jarvisanalytics.com/frame/spring-creek-dental?location_id=8999">Book my appointment</a><a class="btn s" href="tel:+19704828883">Call (970) 482-8883</a></div>
+</div></section>
+<section class="band" id="about"><div class="wrap">
+  <h2>Our practice</h2>
+  <p class="lead">Spring Creek Dental has been serving the Fort Collins community since 1977. Under the guidance of Dr. Joel Kaines and Dr. Lindsey Cosper, the practice offers general, cosmetic and emergency care.</p>
+  <p class="lead">We focus on natural-looking results over artificial enhancements.</p>
+  <div class="grp"><h3>Our dentists</h3><div class="links">
+    <a href="https://www.mydentistfortcollins.com/our-practice/our-team/dr-kaines">Dr. Joel R. Kaines <span>Profile <span aria-hidden="true">→</span></span></a>
+    <a href="https://www.mydentistfortcollins.com/our-practice/our-team/dr-cosper">Dr. Lindsey L. Cosper <span>Profile <span aria-hidden="true">→</span></span></a>
+    <a href="https://www.mydentistfortcollins.com/our-practice">About the practice <span>Page <span aria-hidden="true">→</span></span></a>
+  </div></div>
+</div></section>
+<section class="band" id="services" style="padding-top:0"><div class="wrap">
+  <h2>Services</h2>
+  <div class="grp"><h3>General dentistry</h3><div class="links">
+    <a href="https://www.mydentistfortcollins.com/services/general-dentistry">General dentistry <span aria-hidden="true">→</span></a>
+    <a href="https://www.mydentistfortcollins.com/services/general-dentistry/fort-collins-pediatric-dentistry">Pediatric dentistry <span aria-hidden="true">→</span></a>
+    <a href="https://www.mydentistfortcollins.com/services/general-dentistry/restorative-dentistry/fort-collins-dental-crowns">Crowns &amp; onlays <span aria-hidden="true">→</span></a>
+    <a href="https://www.mydentistfortcollins.com/services/general-dentistry/restorative-dentistry/fort-collins-dentures">Dentures <span aria-hidden="true">→</span></a>
+  </div></div>
+  <div class="grp"><h3>Cosmetic dentistry</h3><div class="links">
+    <a href="https://www.mydentistfortcollins.com/services/cosmetic-dentistry">Cosmetic dentistry <span aria-hidden="true">→</span></a>
+    <a href="https://www.mydentistfortcollins.com/services/cosmetic-dentistry/fort-collins-veneers">Veneers <span aria-hidden="true">→</span></a>
+    <a href="https://www.mydentistfortcollins.com/services/cosmetic-dentistry/fort-collins-smile-makeover">Smile makeover <span aria-hidden="true">→</span></a>
+  </div></div>
+</div></section>
+<section class="pat band" id="patients"><div class="wrap">
+  <h2>For patients</h2>
+  <p class="lead">Spring Creek Dental is currently accepting new patients at our Fort Collins dentist office.</p>
+  <div class="links">
+    <a href="https://schedule.jarvisanalytics.com/frame/spring-creek-dental?location_id=8999">Book an appointment <span>Online <span aria-hidden="true">→</span></span></a>
+    <a href="https://www.mydentistfortcollins.com/patient-resources/patient-forms">Patient forms <span>Page <span aria-hidden="true">→</span></span></a>
+    <a href="https://www.mydentistfortcollins.com/patient-resources/initial-visit">Your first visit <span>Page <span aria-hidden="true">→</span></span></a>
+    <a href="https://pay.balancecollect.com/m/springcreekdental">Pay your bill <span>Page <span aria-hidden="true">→</span></span></a>
+    <a href="https://www.mydentistfortcollins.com/patient-resources">All patient resources <span>Page <span aria-hidden="true">→</span></span></a>
+  </div>
+  <p class="note">Booking, forms and bill payment open on the practice’s current website and services, exactly as they are.</p>
+</div></section>
+<section class="visit band" id="visit"><div class="wrap">
+  <div><h2>Hours</h2>
+    <ul class="hours"><li><span>Monday – Thursday</span><span>8:00 am – 5:00 pm</span></li><li><span>Friday</span><span>8:00 am – 2:00 pm</span></li><li><span>Saturday – Sunday</span><span>Closed</span></li></ul>
+  </div>
+  <div><h2>Contact</h2>
+    <dl>
+      <div><dt>Address</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=2001+S+Shields+St+Bldg+C1+Fort+Collins+CO+80526">2001 S Shields St, Bldg C1<br>Fort Collins, CO 80526</a></dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+19704828883">(970) 482-8883</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:springcreekdds@gmail.com">springcreekdds@gmail.com</a></dd></div>
+    </dl>
+  </div>
+</div></section>
+<section class="book band"><div class="wrap">
+  <h2>Ready for your visit?</h2>
+  <p>Book online, call the office at (970) 482-8883, or send a message through the contact page.</p>
+  <div class="btns"><a class="btn p" href="https://schedule.jarvisanalytics.com/frame/spring-creek-dental?location_id=8999">Book my appointment</a><a class="btn s" href="https://www.mydentistfortcollins.com/contact">Contact page</a></div>
+</div></section>
+</main>
+<footer>Sample redesign by Seers Studios · Practice details taken from Spring Creek Dental’s own public website · Booking, form, payment and page links go to the practice’s existing pages</footer>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
+<title>Raven + Root Co. sample redesign</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@600;700&family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3efe4;--ink:#1c201b;--soft:#4a5148;--leaf:#2f4a36;--deep:#151a16;--sage:#c9d6b4;--sand:#e4dcc6;--line:#d8d0bb}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Mulish,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{line-height:1.15;margin:0}
+h1,h2{font-family:"Cormorant SC",Georgia,serif;font-weight:700;letter-spacing:.01em}
+h3{font-weight:800}
+a{color:inherit}a:focus-visible{outline:3px solid var(--leaf);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(40px,7vw,88px) max(5vw,18px)}.wrap{max-width:1100px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px;text-align:center}
+.btn.p{background:var(--leaf);color:#fff}.btn.s{border:2px solid var(--ink)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+h2{font-size:clamp(30px,5.4vw,46px);color:var(--leaf)}.lead{color:var(--soft);max-width:62ch}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.sample{background:#fbecc4;color:#2a2112;font-size:14px;padding:6px max(5vw,18px);text-align:center}.sample a{font-weight:700;display:inline-flex;align-items:center;min-height:44px;padding:0 2px}
+header{position:sticky;top:0;z-index:5;background:rgba(243,239,228,.97);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(5vw,18px)}
+.logo{display:inline-block;padding:4px 0;font:700 26px/1.1 "Cormorant SC",Georgia,serif;text-decoration:none;color:var(--deep)}.logo small{display:block;font:600 12.5px/1.3 Mulish,system-ui,sans-serif;color:var(--soft)}
+.call{white-space:nowrap;text-decoration:none;font-weight:700;background:var(--leaf);color:#fff;border-radius:10px;padding:12px 14px;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+nav{display:flex;gap:2px}nav a{text-decoration:none;color:var(--soft);font-size:15px;font-weight:600;padding:10px 12px;border-radius:10px}
+nav a:hover{background:var(--sand);color:var(--ink)}
+.jump{display:none}
+@media(max-width:820px){html{scroll-padding-top:164px}nav{display:none}.jump{display:flex;gap:8px;overflow-x:auto;padding:4px max(5vw,18px) 10px;-webkit-overflow-scrolling:touch}.jump a{flex:0 0 auto;text-decoration:none;font-size:14px;font-weight:700;color:var(--leaf);background:var(--sand);border-radius:999px;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center}}
+
+.hero{background:radial-gradient(120% 90% at 85% 10%,#3c5b43 0,#1f2e22 55%,var(--deep) 100%);color:#fff}
+.hero .kicker{display:inline-block;font-weight:800;color:#18240f;background:var(--sage);border-radius:999px;padding:5px 14px;font-size:14px;margin:0 0 18px}
+.hero h1{font-size:clamp(34px,9vw,66px);overflow-wrap:break-word;max-width:16ch}
+.hero p{font-size:18px;color:#e2e8dc;max-width:54ch;margin:18px 0 28px}
+.hero .btn.p{background:var(--sage);color:#18240f}.hero .btn.s{border-color:#fff;color:#fff}
+.hero a:focus-visible,.visit a:focus-visible{outline-color:var(--sage)}
+
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:28px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;display:flex;flex-direction:column}
+.card h3{font-size:20px;color:var(--leaf)}
+.card p{margin:8px 0 14px;color:var(--soft)}
+.card a{margin-top:auto;font-weight:700;color:var(--leaf);display:inline-flex;align-items:center;min-height:44px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding:0;list-style:none}
+.facts li{background:var(--sand);color:var(--deep);font-weight:700;border-radius:999px;padding:8px 16px}
+
+.care{background:var(--sand)}
+
+.visit{background:var(--deep);color:#e9ede4}
+.visit h2{color:#fff}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,60px)}
+.hours{list-style:none;padding:0;margin:20px 0 0}
+.hours li{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;padding:11px 0;border-bottom:1px solid #34402f}
+.note{color:#c3cbbd;font-size:15px;margin-top:14px}
+dl{margin:20px 0 0;display:grid;gap:16px}dt{font-size:14px;font-weight:700;color:var(--sage)}dd{margin:2px 0 0;font-size:17px;overflow-wrap:anywhere}
+.visit a{color:#fff}dd a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:820px){.visit .wrap{grid-template-columns:1fr}}
+
+.book{text-align:center}
+.book p{max-width:52ch;margin:12px auto 24px;color:var(--soft)}
+.book .btns{justify-content:center}
+footer{padding:26px max(5vw,18px);font-size:14px;color:var(--soft);text-align:center}
+@media(max-width:360px){.jump{gap:6px;padding-left:12px;padding-right:12px}.jump a{padding:10px 10px;font-size:13px}.call{padding:12px 10px}.logo{font-size:22px}}
+</style>
+</head>
+<body>
+<div class="sample" role="note">Sample redesign made by <a href="https://seersstudios.github.io">Seers Studios</a> to show an idea. This is not the official Raven + Root Co. website: visit <span style="white-space:nowrap"><a href="https://www.ravenrootco.com/">ravenrootco.com</a>.</span></div>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Raven + Root Co.<small>Plant boutique, St. George</small></a>
+    <nav aria-label="Main"><a href="#shop">Plants &amp; pots</a><a href="#care">Plant care</a><a href="#visit">Hours &amp; Contact</a></nav>
+    <a class="call" href="tel:+14352517715">Call us</a>
+  </div>
+  <nav class="jump" aria-label="Jump to section"><a href="#shop">Plants &amp; pots</a><a href="#care">Care</a><a href="#visit">Visit</a></nav>
+</header>
+
+<main>
+<section class="hero band" id="top"><div class="wrap">
+  <p class="kicker">Passion for plants</p>
+  <h1>Welcome to Raven + Root Co.</h1>
+  <p>Discover the beauty of nature at our plant store in St. George, UT, where vibrant greenery meets unique decor.</p>
+  <div class="btns"><a class="btn p" href="https://www.google.com/maps/search/?api=1&amp;query=Raven+%26+Root+Co.+175+W+900+S+Suite+13+St.+George+UT+84770">Get directions</a><a class="btn s" href="tel:+14352517715">Call (435) 251-7715</a></div>
+</div></section>
+
+<section class="band" id="shop"><div class="wrap">
+  <h2>Your local plant boutique</h2>
+  <p class="lead">Raven + Root Co. is your local plant boutique offering rare and common houseplants, plant pots, and plant care supplies.</p>
+  <div class="cols">
+    <div class="card"><h3>Plants</h3><p>Indoor plants, some outdoor plants, succulents and cacti.</p><a href="https://www.ravenrootco.com/projects-7">See plants</a></div>
+    <div class="card"><h3>Pots &amp; Supplies</h3><p>Plant pots, self-watering planters and plant care supplies.</p><a href="https://www.ravenrootco.com/s-projects-basic">See pots &amp; supplies</a></div>
+    <div class="card"><h3>Home decor</h3><p>Unique decor to go with your greenery.</p><a href="#visit">Visit the shop</a></div>
+  </div>
+  <ul class="facts" aria-label="At a glance"><li>Rare and common houseplants</li><li>Care instructions with every purchase</li><li>Just off Bluff Street</li></ul>
+</div></section>
+
+<section class="care band" id="care"><div class="wrap">
+  <h2>Plant care</h2>
+  <p class="lead">Detailed care instructions come with every purchase, and there’s a free wall of care postcards in the shop. You’ll find more care tips on the shop’s blog.</p>
+  <div class="btns" style="margin-top:22px"><a class="btn p" href="https://www.ravenrootco.com/blog">Read plant care tips</a><a class="btn s" href="https://www.ravenrootco.com/general-4">FAQ</a></div>
+</div></section>
+
+<section class="visit band" id="visit"><div class="wrap">
+  <div>
+    <h2>Store hours</h2>
+    <ul class="hours">
+      <li><span>Tuesday – Friday</span><span>10:00 am – 6:00 pm</span></li>
+      <li><span>Saturday</span><span>10:00 am – 2:00 pm</span></li>
+    </ul>
+    <p class="note">Just off Bluff Street in Holiday Square, in the same complex as Croshaw’s Pies and Tom’s Deli.</p>
+  </div>
+  <div>
+    <h2>Visit us</h2>
+    <dl>
+      <div><dt>Address</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Raven+%26+Root+Co.+175+W+900+S+Suite+13+St.+George+UT+84770">175 W 900 S Suite 13<br>St. George, UT 84770</a></dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+14352517715">(435) 251-7715</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:ravenrootco@gmail.com">ravenrootco@gmail.com</a></dd></div>
+      <div><dt>Follow along</dt><dd><a href="https://www.instagram.com/raven_rootco">Instagram @raven_rootco</a></dd><dd><a href="https://www.facebook.com/ravenrootco">Raven + Root Co. on Facebook</a></dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section class="book band"><div class="wrap">
+  <h2>Come say hello</h2>
+  <p>Open Tuesday to Friday, 10 am to 6 pm, and Saturdays, 10 am to 2 pm, at 175 W 900 S Suite 13, St. George.</p>
+  <div class="btns" style="justify-content:center"><a class="btn p" href="https://www.google.com/maps/search/?api=1&amp;query=Raven+%26+Root+Co.+175+W+900+S+Suite+13+St.+George+UT+84770">Get directions</a><a class="btn s" href="https://www.ravenrootco.com/contact-us">Get monthly updates</a></div>
+</div></section>
+</main>
+<footer>Sample redesign by Seers Studios · Details taken from Raven + Root Co.’s own public website · Contact links go to the shop’s existing email, phone and pages</footer>
+</body>
+</html>

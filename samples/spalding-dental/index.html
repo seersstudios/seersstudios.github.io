@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
+<title>Spalding Dental sample redesign</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f9fb;--ink:#13293a;--soft:#46596a;--acc:#2f6b5e;--accdk:#1f4a41;--tint:#e5f1ee;--line:#c9e0da;--pill:#cfeee5;--pillink:#123029}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-weight:800;line-height:1.15;margin:0}
+a{color:inherit}a:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(40px,7vw,88px) max(5vw,18px)}.wrap{max-width:1100px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px;text-align:center}
+.btn.p{background:var(--acc);color:#fff}.btn.s{border:2px solid var(--ink)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+h2{font-size:clamp(28px,5vw,42px);color:var(--accdk)}.lead{color:var(--soft);max-width:62ch}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.sample{background:#fbecc4;color:#2a2112;font-size:14px;padding:6px max(5vw,18px);text-align:center}.sample a{font-weight:700;display:inline-flex;align-items:center;min-height:44px;padding:0 2px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(5vw,18px)}
+.logo{display:inline-block;min-height:44px;padding:4px 0;font-weight:800;font-size:21px;text-decoration:none;color:var(--accdk);line-height:1.15}.logo small{display:block;font-weight:600;font-size:12.5px;color:var(--soft)}
+.call{flex-shrink:0;white-space:nowrap;text-decoration:none;font-weight:700;background:var(--acc);color:#fff;border-radius:10px;padding:12px 14px;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+nav{display:flex;gap:2px}nav a{text-decoration:none;color:var(--soft);font-size:15px;font-weight:600;padding:10px 12px;border-radius:10px}
+nav a:hover{background:var(--tint);color:var(--ink)}
+.jump{display:none}
+@media(max-width:820px){html{scroll-padding-top:164px}nav{display:none}.jump{display:flex;gap:8px;overflow-x:auto;padding:4px max(5vw,18px) 10px;-webkit-overflow-scrolling:touch}.jump a{flex:0 0 auto;text-decoration:none;font-size:14px;font-weight:700;color:var(--accdk);background:var(--tint);border-radius:999px;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center}}
+.hero{background:linear-gradient(160deg,var(--accdk),var(--acc));color:#fff}
+.hero .kicker{font-weight:700;color:var(--pill);margin:0 0 10px}
+.hero h1{margin-bottom:16px;font-size:clamp(28px,8.4vw,60px);overflow-wrap:break-word;max-width:18ch}
+.hero p{font-size:18px;color:#f3f3f3;max-width:54ch;margin:18px 0 28px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
+.pills li{font-size:14px;font-weight:700;color:var(--pillink);background:var(--pill);border-radius:999px;padding:5px 14px}
+.hero .btn.p{background:var(--pill);color:var(--pillink)}.hero .btn.s{border-color:#fff;color:#fff}
+.hero a:focus-visible,.visit a:focus-visible{outline-color:#fff}
+.grp{margin-top:30px}.grp h3{font-size:22px;color:var(--accdk);margin-bottom:12px}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;max-width:900px}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;font-weight:700;min-height:56px}
+.links a span{color:var(--soft);font-weight:600;font-size:14px;white-space:nowrap;flex-shrink:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:26px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}.card h3{font-size:20px;color:var(--accdk);margin-bottom:8px}
+.card ul{margin:0;padding-left:20px;color:var(--soft)}.card li{margin:4px 0}
+.pat{background:var(--tint)}
+.pat .links{grid-template-columns:1fr;max-width:640px;margin-top:22px}
+.note{color:var(--soft);font-size:15px;max-width:62ch;margin-top:18px}
+.visit{background:var(--accdk);color:#f4f4f4}.visit h2{color:#fff}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,60px)}
+.hours{list-style:none;padding:0;margin:20px 0 0}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.22)}
+dl{margin:20px 0 0;display:grid;gap:16px}dt{font-size:14px;font-weight:700;color:var(--pill)}dd{margin:2px 0 0;font-size:17px;overflow-wrap:anywhere}
+.visit a{color:#fff}dd a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:820px){.visit .wrap{grid-template-columns:1fr}}
+.book{text-align:center}.book p{max-width:52ch;margin:12px auto 24px;color:var(--soft)}.book .btns{justify-content:center}
+footer{padding:26px max(5vw,18px);font-size:14px;color:var(--soft);text-align:center}
+@media(max-width:360px){.jump{gap:6px;padding-left:12px;padding-right:12px}.jump a{padding:10px 10px;font-size:13px}.call{padding:12px 10px}.logo{font-size:18px}}
+</style>
+</head>
+<body>
+<div class="sample" role="note">Sample redesign made by <a href="https://seersstudios.github.io">Seers Studios</a> to show an idea. This is not the official website of Spalding Dental: visit <span style="white-space:nowrap"><a href="https://www.spaldingdental.com/">spaldingdental.com</a>.</span></div>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Spalding Dental<small>Your Dental Home · Anchorage, AK</small></a>
+    <nav aria-label="Main"><a href="#about">About</a><a href="#services">Services</a><a href="#patients">Patient forms</a><a href="#visit">Contact</a></nav>
+    <a class="call" href="tel:+19072767366">Call us</a>
+  </div>
+  <nav class="jump" aria-label="Jump to section"><a href="#about">About</a><a href="#services">Services</a><a href="#patients">Forms</a><a href="#visit">Contact</a></nav>
+</header>
+<main>
+<section class="hero band" id="top"><div class="wrap">
+  <p class="kicker">Dentist in Anchorage, Alaska</p>
+  <h1>Patient centered treatment</h1>
+  <ul class="pills"><li>Caring</li><li>Respect</li><li>Honesty</li><li>Responsibility</li></ul>
+  <p>Spalding Dental offers comprehensive family, general and cosmetic dentistry care in Anchorage. The team at Spalding Dental will help you keep your teeth and gums healthy and looking great for years to come.</p>
+  <div class="btns"><a class="btn p" href="https://ib4.me/zR_15ay">Request an Appointment</a><a class="btn s" href="tel:+19072767366">Call 907 276-7366</a></div>
+</div></section>
+<section class="band" id="about"><div class="wrap">
+  <h2>Your Dental Home</h2>
+  <p class="lead">Dr. Charles Spalding and Dr. Shannon Spalding, with associate dentist Dr. Kameron Zimin, DMD, and the office team.</p>
+  <p class="lead">Emergency appointments generally available same day, please call if you have an emergency.</p>
+  <div class="grp"><div class="links">
+    <a href="https://www.spaldingdental.com/about-us">About us <span>Page <span aria-hidden="true">→</span></span></a>
+  </div></div>
+</div></section>
+<section class="band" id="services" style="padding-top:0"><div class="wrap">
+  <h2>Our Services</h2>
+  <p class="lead">Comprehensive family, general and cosmetic dentistry.</p>
+  <div class="cards">
+    <div class="card"><h3>Restorative</h3><ul><li>Tooth-colored fillings</li><li>Crowns and bridges (gold and porcelain)</li><li>Same-day crowns</li><li>Implants</li></ul></div>
+    <div class="card"><h3>General &amp; Family</h3><ul><li>Cleanings</li><li>Digital x-rays</li><li>Root canals</li><li>Extractions</li></ul></div>
+  </div>
+  <div class="grp"><div class="links">
+    <a href="https://www.spaldingdental.com/services">All services <span>Page <span aria-hidden="true">→</span></span></a>
+    <a href="https://www.spaldingdental.com/specialty-referrals">Specialty referrals <span>Page <span aria-hidden="true">→</span></span></a>
+  </div></div>
+</div></section>
+<section class="pat band" id="patients"><div class="wrap">
+  <h2>Patient forms</h2>
+  <p class="lead">Fill out your new patient forms ahead of time to make your visit quick and seamless.</p>
+  <div class="links">
+    <a href="https://www.ident.ws/template_include/new_patient_sign_in.do?site=20320&amp;practiceId=62000">New Patient Paperwork <span>Secure site <span aria-hidden="true">→</span></span></a>
+    <a href="https://www.spaldingdental.com/gallery">Office policy &amp; records release <span>Page <span aria-hidden="true">→</span></span></a>
+  </div>
+  <p class="note">These links open the practice’s current forms and pages, exactly as they are.</p>
+</div></section>
+<section class="visit band" id="visit"><div class="wrap">
+  <div><h2>Visit</h2>
+    <dl>
+      <div><dt>Address</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=2525+Gambell+St+Suite+304+Anchorage+AK+99503">2525 Gambell St Suite 304<br>Anchorage, AK 99503</a></dd></div>
+    </dl>
+  </div>
+  <div><h2>Contact</h2>
+    <dl>
+      <div><dt>Phone</dt><dd><a href="tel:+19072767366">907 276-7366</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:drcharlie@akdds.net">drcharlie@akdds.net</a></dd></div>
+    </dl>
+  </div>
+</div></section>
+<section class="book band"><div class="wrap">
+  <h2>Request an appointment</h2>
+  <p>Use the practice’s appointment request link, or call the office.</p>
+  <div class="btns"><a class="btn p" href="https://ib4.me/zR_15ay">Request an Appointment</a><a class="btn s" href="tel:+19072767366">Call 907 276-7366</a></div>
+</div></section>
+</main>
+<footer>Sample redesign by Seers Studios · Practice details taken from the practice’s own public website · Form and page links go to the practice’s existing website and services</footer>
+</body>
+</html>
